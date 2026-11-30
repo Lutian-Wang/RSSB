@@ -1,0 +1,55 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : sbox8_rs_du4_nl112_inverse_182p654
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:53:54 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[2] (input port clocked by vclk)
+  Endpoint: y[3] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[2] (in)                                        0.0242    0.0235     0.0235 r
+  x[2] (net)                     6       9.5548              0.0000     0.0235 r
+  U185/Z (BUF_X1)                                  0.0181    0.0388     0.0623 r
+  n232 (net)                     3       6.6514              0.0000     0.0623 r
+  g4/ZN (INV_X1)                                   0.0121    0.0215     0.0838 f
+  c0_w12 (net)                   6       9.2411              0.0000     0.0838 f
+  g59/ZN (OAI21_X1)                                0.0182    0.0326     0.1163 r
+  c0_w67 (net)                   1       1.6621              0.0000     0.1163 r
+  g62/ZN (OAI21_X1)                                0.0098    0.0160     0.1323 f
+  c0_w70 (net)                   1       1.5023              0.0000     0.1323 f
+  g63/ZN (NAND2_X1)                                0.0131    0.0211     0.1534 r
+  c0_w71 (net)                   1       3.3289              0.0000     0.1534 r
+  g74/ZN (OAI21_X2)                                0.0095    0.0172     0.1706 f
+  c0_w82 (net)                   1       3.3078              0.0000     0.1706 f
+  g109/ZN (OAI21_X2)                               0.0263    0.0405     0.2112 r
+  c0_w117 (net)                  1       6.8009              0.0000     0.2112 r
+  y[3] (out)                                       0.0263    0.0000     0.2112 r
+  data arrival time                                                     0.2112
+
+  max_delay                                                  0.2080     0.2080
+  output external delay                                      0.0000     0.2080
+  data required time                                                    0.2080
+  -------------------------------------------------------------------------------
+  data required time                                                    0.2080
+  data arrival time                                                    -0.2112
+  -------------------------------------------------------------------------------
+  slack (VIOLATED)                                                     -0.0032
+
+
+1

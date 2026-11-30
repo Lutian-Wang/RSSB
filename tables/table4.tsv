@@ -1,0 +1,8 @@
+id	r	triple	model_ps	method	netlist	truth
+r1_du	1	48,128,4	100.069	exhaustive	search/rotation-period/witnesses/r1_du.v	search/rotation-period/witnesses/r1_du.hex
+r2_du	2	44,160,3	100.069	exhaustive	search/rotation-period/witnesses/r2_du.v	search/rotation-period/witnesses/r2_du.hex
+r4_du	4	32,128,4	111.022	heuristic	search/rotation-period/witnesses/r4_du.v	search/rotation-period/witnesses/r4_du.hex
+r4_linear	4	42,96,4	111.905	heuristic	search/rotation-period/witnesses/r4_linear.v	search/rotation-period/witnesses/r4_linear.hex
+r8_fast	8	32,128,3	100.069	heuristic	search/rotation-period/witnesses/r8_fast.v	search/rotation-period/witnesses/r8_fast.hex
+r8_du	8	32,128,4	109.295	heuristic	search/rotation-period/witnesses/r8_du.v	search/rotation-period/witnesses/r8_du.hex
+r8_linear	8	38,96,4	111.905	heuristic	search/rotation-period/witnesses/r8_linear.v	search/rotation-period/witnesses/r8_linear.hex

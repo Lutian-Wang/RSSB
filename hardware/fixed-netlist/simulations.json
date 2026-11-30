@@ -1,0 +1,42 @@
+[
+  {
+    "design": "r2_152652_844301",
+    "netlist": "v/r2_152652_844301.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "r2_152652_844301",
+    "netlist": "results/r2_152652_844301_184ps/mapped.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "lut_r2_152652_844301",
+    "netlist": "v/lut_r2_152652_844301.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "lut_r2_152652_844301",
+    "netlist": "results/lut_r2_152652_844301_340ps/mapped.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "id92_6366_rot1",
+    "netlist": "v/id92_6366_rot1.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "id92_6366_rot1",
+    "netlist": "results/id92_6366_rot1_218ps/mapped.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "lut_id92_6366_rot1",
+    "netlist": "v/lut_id92_6366_rot1.v",
+    "inputs_checked": 256
+  },
+  {
+    "design": "lut_id92_6366_rot1",
+    "netlist": "results/lut_id92_6366_rot1_344ps/mapped.v",
+    "inputs_checked": 256
+  }
+]

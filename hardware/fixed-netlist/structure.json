@@ -1,0 +1,112 @@
+[
+  {
+    "design": "r2_152652_844301",
+    "outputs_with_same_gate_tree": 8,
+    "outputs_checked": 8,
+    "input_cells": {
+      "INV": 268,
+      "OAI21": 264,
+      "NOR2": 8,
+      "OAI22": 12,
+      "NAND2": 12,
+      "NAND3": 12,
+      "NAND4": 4
+    },
+    "output_cells": {
+      "INV": 302,
+      "OAI21": 264,
+      "NOR2": 8,
+      "OAI22": 12,
+      "NAND2": 12,
+      "NAND3": 12,
+      "NAND4": 4,
+      "CLKBUF": 1
+    },
+    "added_cell_types": {
+      "CLKBUF": 1,
+      "INV": 34
+    },
+    "original_instances_with_changed_type_or_missing": {}
+  },
+  {
+    "design": "lut_r2_152652_844301",
+    "outputs_with_same_gate_tree": 8,
+    "outputs_checked": 8,
+    "input_cells": {
+      "INV": 8,
+      "NAND4": 96,
+      "NOR2": 256,
+      "NOR4": 272,
+      "NAND2": 8
+    },
+    "output_cells": {
+      "NAND4": 96,
+      "NOR2": 256,
+      "NOR4": 272,
+      "NAND2": 8,
+      "INV": 102,
+      "CLKBUF": 1,
+      "BUF": 4
+    },
+    "added_cell_types": {
+      "INV": 94,
+      "CLKBUF": 1,
+      "BUF": 4
+    },
+    "original_instances_with_changed_type_or_missing": {}
+  },
+  {
+    "design": "id92_6366_rot1",
+    "outputs_with_same_gate_tree": 8,
+    "outputs_checked": 8,
+    "input_cells": {
+      "INV": 480,
+      "NAND2": 96,
+      "OAI21": 496,
+      "OAI22": 32,
+      "NAND4": 16,
+      "NOR2": 8
+    },
+    "output_cells": {
+      "INV": 502,
+      "NAND2": 96,
+      "OAI21": 496,
+      "OAI22": 32,
+      "NAND4": 16,
+      "NOR2": 8,
+      "BUF": 46,
+      "CLKBUF": 66
+    },
+    "added_cell_types": {
+      "BUF": 46,
+      "CLKBUF": 66,
+      "INV": 22
+    },
+    "original_instances_with_changed_type_or_missing": {}
+  },
+  {
+    "design": "lut_id92_6366_rot1",
+    "outputs_with_same_gate_tree": 8,
+    "outputs_checked": 8,
+    "input_cells": {
+      "INV": 8,
+      "NAND4": 96,
+      "NOR2": 256,
+      "NOR4": 272,
+      "NAND2": 8
+    },
+    "output_cells": {
+      "INV": 93,
+      "NAND4": 96,
+      "NOR2": 256,
+      "NOR4": 272,
+      "NAND2": 8,
+      "BUF": 8
+    },
+    "added_cell_types": {
+      "INV": 85,
+      "BUF": 8
+    },
+    "original_instances_with_changed_type_or_missing": {}
+  }
+]

@@ -1,0 +1,14 @@
+module	bits	cells	model_latency_ps	max_input_fanout	max_internal_fanout	area_GE_unit_drive	DU	L
+sbox8_rs_du4_nl112_180p538	8	856	180.538	127	9	992.0	4	32
+sbox8_rs_du4_nl112_inverse_182p654	8	880	182.654	132	6	1013.3	4	32
+sbox5_ab_110p471	5	50	110.471	13	2	53.0	2	8
+sbox5_du6_84p701	5	30	84.701	7	1	30.0	6	16
+sbox5_du4_l12_93p188	5	41	93.188	14	1	45.3	4	12
+sbox5_du4_l16_93p188	5	36	93.188	12	2	40.7	4	16
+sbox7_rs_du8_109p789	7	56	109.789	15	1	70.0	8	32
+bilgin_5bit_x5	5	41	405.266	6	5	66.7	2	8
+bilgin_5bit_x3	5	41	405.266	6	4	70.7	2	8
+bilgin_5bit_fides	5	41	500.333	5	4	70.7	2	8
+bilgin_6bit_q2258	6	54	427.314	5	3	92.0	4	16
+bilgin_6bit_q2263	6	56	427.314	6	6	93.3	4	16
+bilgin_7bit_x3	7	108	551.304	11	6	188.7	2	16

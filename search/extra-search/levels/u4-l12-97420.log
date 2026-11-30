@@ -1,0 +1,14 @@
+anchors=177 shard=0/1 assigned=177 functions=147281 bound=97420 U=4 L=12
+done=16/177 prefixes=3233 completions=12 hit=0
+done=32/177 prefixes=5110 completions=71 hit=0
+done=48/177 prefixes=9345 completions=119 hit=0
+done=64/177 prefixes=12237 completions=595 hit=0
+done=80/177 prefixes=15656 completions=1299 hit=0
+done=96/177 prefixes=19364 completions=1329 hit=0
+done=112/177 prefixes=23078 completions=1454 hit=0
+done=128/177 prefixes=26771 completions=1495 hit=0
+done=144/177 prefixes=30393 completions=2410 hit=0
+done=160/177 prefixes=33718 completions=2423 hit=0
+done=176/177 prefixes=37836 completions=2429 hit=0
+done=177/177 prefixes=38905 completions=2445 hit=0
+END hit=0 completed_anchors=177 assigned=177

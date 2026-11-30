@@ -1,0 +1,14 @@
+[2026-11-15 10:24:03] start aes_rs J=4 R=20
+OK latency=182.654 DU=4 L=32 NL=112 deg=7 cells/coordinate=106 total=848 fixed points=2 involution=False path=NAND3-INV-OAI21-NAND2-OAI21-OAI21
+S = 0 37 74 162 148 145 69 109 41 213 35 179 138 207 218 9 82 68 171 160 70 215 103 195 21 154 159 6 181 183 18 152 164 186 136 83 87 75 65 227 140 90
+done; hits in out/hits.log
+id 1004: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=99 total=792 fixed points=2 involution=False path=INV-OAI21-OAI21-NAND2-OAI21-OAI21
+id 157: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=104 total=832 fixed points=2 involution=False path=INV-OAI21-OAI21-NAND2-OAI21-OAI21
+id 214: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=106 total=848 fixed points=10 involution=False path=OAI21-INV-OAI21-NAND2-OAI21-OAI21
+id 404: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=103 total=824 fixed points=4 involution=False path=INV-OAI21-OAI21-NAND2-OAI21-OAI21
+id 436: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=100 total=800 fixed points=0 involution=False path=INV-OAI21-OAI21-NAND2-OAI21-OAI21
+id 926: OK latency=180.538 DU=4 L=32 NL=112 deg=7 cells/coordinate=107 total=856 fixed points=4 involution=False path=INV-OAI21-OAI21-NAND2-OAI21-OAI21
+id 1000: OK latency=182.654 DU=4 L=32 NL=112 deg=7 cells/coordinate=108 total=864 fixed points=2 involution=False path=INV-NAND3-OAI21-NAND2-OAI21-OAI21
+id 1004: OK latency=182.654 DU=4 L=32 NL=112 deg=7 cells/coordinate=109 total=872 fixed points=2 involution=False path=NAND3-INV-OAI21-NAND2-OAI21-OAI21
+id 1006: OK latency=182.654 DU=4 L=32 NL=112 deg=7 cells/coordinate=110 total=880 fixed points=0 involution=False path=INV-NAND3-OAI21-NAND2-OAI21-OAI21
+id 1019: OK latency=182.654 DU=4 L=32 NL=112 deg=7 cells/coordinate=105 total=840 fixed points=2 involution=False path=NAND3-INV-OAI21-NAND2-OAI21-OAI21

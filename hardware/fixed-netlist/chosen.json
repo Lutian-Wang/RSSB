@@ -1,0 +1,46 @@
+[
+  {
+    "design": "r2_152652_844301",
+    "target_ps": 184,
+    "status": "MET",
+    "arrival_ps": 183.9,
+    "slack_ps": 0.1,
+    "area_um2": 546.098005,
+    "area_GE": 684.3,
+    "cells": 615,
+    "tag": "r2_152652_844301_184ps"
+  },
+  {
+    "design": "lut_r2_152652_844301",
+    "target_ps": 340,
+    "status": "MET",
+    "arrival_ps": 340.0,
+    "slack_ps": 0.0,
+    "area_um2": 894.824014,
+    "area_GE": 1121.3,
+    "cells": 739,
+    "tag": "lut_r2_152652_844301_340ps"
+  },
+  {
+    "design": "id92_6366_rot1",
+    "target_ps": 218,
+    "status": "MET",
+    "arrival_ps": 217.9,
+    "slack_ps": 0.1,
+    "area_um2": 1160.558008,
+    "area_GE": 1454.3,
+    "cells": 1262,
+    "tag": "id92_6366_rot1_218ps"
+  },
+  {
+    "design": "lut_id92_6366_rot1",
+    "target_ps": 344,
+    "status": "MET",
+    "arrival_ps": 344.0,
+    "slack_ps": 0.0,
+    "area_um2": 856.520012,
+    "area_GE": 1073.3,
+    "cells": 733,
+    "tag": "lut_id92_6366_rot1_344ps"
+  }
+]

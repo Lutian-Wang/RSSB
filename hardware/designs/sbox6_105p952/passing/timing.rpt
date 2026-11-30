@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : sbox6_105p952
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:54:16 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[5] (input port clocked by vclk)
+  Endpoint: y[4] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[5] (in)                                        0.0063    0.0044     0.0044 r
+  x[5] (net)                     1       1.7002              0.0000     0.0044 r
+  U4/ZN (INV_X1)                                   0.0046    0.0085     0.0130 f
+  n2 (net)                       1       2.9433              0.0000     0.0130 f
+  U5/ZN (INV_X2)                                   0.0287    0.0344     0.0474 r
+  n3 (net)                      13      22.9025              0.0000     0.0474 r
+  g36/ZN (NOR2_X1)                                 0.0092    0.0130     0.0604 f
+  c4_w4 (net)                    1       1.5583              0.0000     0.0604 f
+  g38/ZN (OAI21_X1)                                0.0252    0.0392     0.0996 r
+  c4_w6 (net)                    1       3.1807              0.0000     0.0996 r
+  g39/ZN (OAI21_X2)                                0.0157    0.0263     0.1259 f
+  c4_w7 (net)                    1       6.8009              0.0000     0.1259 f
+  y[4] (out)                                       0.0157    0.0000     0.1259 f
+  data arrival time                                                     0.1259
+
+  max_delay                                                  0.1260     0.1260
+  output external delay                                      0.0000     0.1260
+  data required time                                                    0.1260
+  -------------------------------------------------------------------------------
+  data required time                                                    0.1260
+  data arrival time                                                    -0.1259
+  -------------------------------------------------------------------------------
+  slack (MET)                                                           0.0001
+
+
+1

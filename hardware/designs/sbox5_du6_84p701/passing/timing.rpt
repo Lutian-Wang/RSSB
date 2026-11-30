@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : sbox5_du6_84p701
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:52:54 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[3] (input port clocked by vclk)
+  Endpoint: y[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[3] (in)                                        0.0098    0.0083     0.0083 r
+  x[3] (net)                     1       3.2509              0.0000     0.0083 r
+  U13/ZN (INV_X2)                                  0.0067    0.0117     0.0200 f
+  n13 (net)                      2       8.6434              0.0000     0.0200 f
+  U15/ZN (INV_X4)                                  0.0084    0.0137     0.0338 r
+  n15 (net)                      6       9.8203              0.0000     0.0338 r
+  g1/ZN (INV_X1)                                   0.0053    0.0094     0.0432 f
+  c0_w1 (net)                    1       3.1428              0.0000     0.0432 f
+  g2/ZN (NAND2_X2)                                 0.0092    0.0147     0.0579 r
+  c0_w2 (net)                    1       3.2864              0.0000     0.0579 r
+  g5/ZN (NAND3_X2)                                 0.0152    0.0255     0.0835 f
+  c0_w5 (net)                    1       6.8009              0.0000     0.0835 f
+  y[0] (out)                                       0.0152    0.0000     0.0835 f
+  data arrival time                                                     0.0835
+
+  max_delay                                                  0.0840     0.0840
+  output external delay                                      0.0000     0.0840
+  data required time                                                    0.0840
+  -------------------------------------------------------------------------------
+  data required time                                                    0.0840
+  data arrival time                                                    -0.0835
+  -------------------------------------------------------------------------------
+  slack (MET)                                                           0.0005
+
+
+1

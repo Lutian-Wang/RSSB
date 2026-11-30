@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : rs153_fwd
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:54:29 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           16
+Number of nets:                           450
+Number of cells:                          442
+Number of combinational cells:            442
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        138
+Number of references:                      16
+
+Combinational area:                453.530001
+Buf/Inv area:                      121.030000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   453.530001
+Total area:                 undefined
+1

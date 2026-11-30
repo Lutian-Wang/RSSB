@@ -1,0 +1,11 @@
+n	U	Lambda	dmin	minimum_ps	witness_triple	netlist	truth	evidence
+3	2	4	2	60.537	2,4,2	tables/witnesses/small-3-2-4.json	tables/truth/small-3-2-4.hex	checks/enumerate_small.txt
+4	4	8	3	82.585	4,8,3	tables/witnesses/small-4-4-8.json	tables/truth/small-4-4-8.hex	checks/enumerate_small.txt
+4	6	8	2	73.301	6,8,2	tables/witnesses/small-4-6-8.json	tables/truth/small-4-6-8.hex	checks/enumerate_small.txt
+4	8	16	1	60.537	8,16,1	tables/witnesses/small-4-8-16.json	tables/truth/small-4-8-16.hex	checks/enumerate_small.txt
+5	8	16	2	82.585	8,16,2	tables/witnesses/small-5-8-16.v	tables/truth/small-5-8-16.hex	search/core/02_exact_search/logs/c_8_16.log
+5	6	16	2	84.701	6,16,2	hardware/designs/sbox5_du6_84p701/source.v	tables/truth/small-5-6-16.hex	search/core/02_exact_search/logs/c_6_16.log
+5	4	16	3	89.466	4,16,3	hardware/designs/sbox5_89p466/source.v	tables/truth/small-5-4-16.hex	search/core/02_exact_search/logs/c_4_16.log
+5	4	12	4	93.188	4,12,4	hardware/designs/sbox5_du4_l12_93p188/source.v	tables/truth/small-5-4-12.hex	search/core/06_replay/rerun_c5_4_12_1thread.log
+5	2	8	2	110.471	2,8,2	hardware/designs/sbox5_ab_110p471/source.v	tables/truth/small-5-2-8.hex	search/manuscript-verification/direct-ab.log
+5	2	12	2	110.471	2,8,2	hardware/designs/sbox5_ab_110p471/source.v	tables/truth/small-5-2-12.hex	search/manuscript-verification/spectrum-check.log

@@ -1,0 +1,19 @@
+class DU<=4 L<=8: 97027 candidate coordinates (balanced, linearity<=8, f(0)=0) on 24 levels, library up to 115.133 ps
+T=  93.188 cand<=T=       60 new=      60 reps=     1 nodes=0 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.420 cand<=T=      180 new=     120 reps=     2 nodes=249 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.953 cand<=T=      330 new=     150 reps=     4 nodes=615 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  99.186 cand<=T=     1050 new=     720 reps=     9 nodes=60673 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 100.069 cand<=T=     3810 new=    2760 reps=    28 nodes=907339 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 101.187 cand<=T=     3870 new=      60 reps=     1 nodes=81810 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 101.302 cand<=T=     5310 new=    1440 reps=    14 nodes=2311283 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 102.185 cand<=T=     5460 new=     150 reps=     3 nodes=114705 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 105.024 cand<=T=     5820 new=     360 reps=     3 nodes=223576 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T= 105.952 cand<=T=     9435 new=    3615 reps=    34 nodes=12594415 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.2s]
+T= 107.140 cand<=T=    12105 new=    2670 reps=    25 nodes=12067811 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.4s]
+T= 108.068 cand<=T=    12775 new=     670 reps=     7 nodes=3390184 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.5s]
+T= 109.295 cand<=T=    17035 new=    4260 reps=    38 nodes=43496588 bijections(L ok)=0 hits=0 EXHAUSTIVE [1.3s]
+T= 109.789 cand<=T=    18415 new=    1380 reps=    15 nodes=12542450 bijections(L ok)=0 hits=0 EXHAUSTIVE [1.5s]
+T= 110.368 cand<=T=    18475 new=      60 reps=     1 nodes=1456071 bijections(L ok)=0 hits=0 EXHAUSTIVE [1.6s]
+T= 110.471 cand<=T=    24235 new=    5760 reps=    50 nodes=31812122 bijections(L ok)=1 hits=1 partial [2.1s]
+HIT class DU<=4 L<=8 minimum latency 110.471 ps: DU=2 L=8 deg=2  S = 0 13 15 10 22 24 29 27 7 6 25 16 19 17 9 3 2 31 11 30 12 18 1 23 4 21 28 5 8 26 20 14
+  coordinates (truth tables, f(0)=0 form): 0ac6f5c6 a0af939c cf9a0356 b41e44ee 66aa3cf0

@@ -1,0 +1,286 @@
+[
+  {
+    "name": "i3_u2_l4",
+    "n": 3,
+    "du": 2,
+    "linearity": 4,
+    "dmin": 2,
+    "r": 3,
+    "involutive": true,
+    "fp": 2,
+    "latency_fs": 73301,
+    "coordinate_fs": [
+      60537,
+      73301,
+      60537
+    ],
+    "cells": 9
+  },
+  {
+    "name": "i4_u8_l16",
+    "n": 4,
+    "du": 8,
+    "linearity": 16,
+    "dmin": 1,
+    "r": 2,
+    "involutive": true,
+    "fp": 10,
+    "latency_fs": 65302,
+    "coordinate_fs": [
+      65302,
+      65302,
+      65302,
+      65302
+    ],
+    "cells": 12
+  },
+  {
+    "name": "i4_u4_l8",
+    "n": 4,
+    "du": 4,
+    "linearity": 8,
+    "dmin": 2,
+    "r": 4,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 82585,
+    "coordinate_fs": [
+      76644,
+      82585,
+      73301,
+      82585
+    ],
+    "cells": 17
+  },
+  {
+    "name": "i4_u6_l8",
+    "n": 4,
+    "du": 4,
+    "linearity": 8,
+    "dmin": 2,
+    "r": 4,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 82585,
+    "coordinate_fs": [
+      76644,
+      82585,
+      73301,
+      82585
+    ],
+    "cells": 17
+  },
+  {
+    "name": "i4_u4_l8_degree3",
+    "n": 4,
+    "du": 4,
+    "linearity": 8,
+    "dmin": 3,
+    "r": 4,
+    "involutive": true,
+    "fp": 6,
+    "latency_fs": 87247,
+    "coordinate_fs": [
+      87247,
+      82585,
+      84701,
+      82585
+    ],
+    "cells": 23
+  },
+  {
+    "name": "i5_u8_l16",
+    "n": 5,
+    "du": 8,
+    "linearity": 16,
+    "dmin": 3,
+    "r": 5,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 87350,
+    "coordinate_fs": [
+      87350,
+      87247,
+      87350,
+      87350,
+      87350
+    ],
+    "cells": 35
+  },
+  {
+    "name": "i5_u6_l16",
+    "n": 5,
+    "du": 6,
+    "linearity": 16,
+    "dmin": 4,
+    "r": 5,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 93188,
+    "coordinate_fs": [
+      93188,
+      93188,
+      87350,
+      93188,
+      87350
+    ],
+    "cells": 36
+  },
+  {
+    "name": "i5_u4_l12",
+    "n": 5,
+    "du": 4,
+    "linearity": 12,
+    "dmin": 4,
+    "r": 5,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 100069,
+    "coordinate_fs": [
+      100069,
+      100069,
+      97953,
+      100069,
+      100069
+    ],
+    "cells": 41
+  },
+  {
+    "name": "i5_u4_l16",
+    "n": 5,
+    "du": 4,
+    "linearity": 16,
+    "dmin": 3,
+    "r": 5,
+    "involutive": true,
+    "fp": 6,
+    "latency_fs": 97953,
+    "coordinate_fs": [
+      97953,
+      97420,
+      97953,
+      95304,
+      95304
+    ],
+    "cells": 42
+  },
+  {
+    "name": "i6_r1",
+    "n": 6,
+    "du": 16,
+    "linearity": 32,
+    "dmin": 2,
+    "r": 1,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 84701,
+    "coordinate_fs": [
+      84701,
+      84701,
+      84701,
+      84701,
+      84701,
+      84701
+    ],
+    "cells": 36
+  },
+  {
+    "name": "i7_r1",
+    "n": 7,
+    "du": 44,
+    "linearity": 80,
+    "dmin": 4,
+    "r": 1,
+    "involutive": true,
+    "fp": 16,
+    "latency_fs": 111022,
+    "coordinate_fs": [
+      111022,
+      111022,
+      111022,
+      111022,
+      111022,
+      111022,
+      111022
+    ],
+    "cells": 70
+  },
+  {
+    "name": "i6_r2",
+    "n": 6,
+    "du": 16,
+    "linearity": 32,
+    "dmin": 2,
+    "r": 2,
+    "involutive": true,
+    "fp": 8,
+    "latency_fs": 82585,
+    "coordinate_fs": [
+      82585,
+      82585,
+      82585,
+      82585,
+      82585,
+      82585
+    ],
+    "cells": 42
+  },
+  {
+    "name": "i6_r3",
+    "n": 6,
+    "du": 16,
+    "linearity": 32,
+    "dmin": 2,
+    "r": 3,
+    "involutive": true,
+    "fp": 4,
+    "latency_fs": 73301,
+    "coordinate_fs": [
+      60537,
+      73301,
+      60537,
+      60537,
+      73301,
+      60537
+    ],
+    "cells": 18
+  },
+  {
+    "name": "i5_apn_inverse",
+    "n": 5,
+    "du": 2,
+    "linearity": 12,
+    "dmin": 4,
+    "r": 5,
+    "involutive": true,
+    "fp": 2,
+    "latency_fs": 143122,
+    "coordinate_fs": [
+      111905,
+      115133,
+      143122,
+      143122,
+      143122
+    ],
+    "cells": 78
+  },
+  {
+    "name": "i5_apn_exact",
+    "n": 5,
+    "du": 2,
+    "linearity": 12,
+    "dmin": 4,
+    "r": 5,
+    "involutive": true,
+    "fp": 2,
+    "latency_fs": 115236,
+    "coordinate_fs": [
+      115236,
+      111905,
+      115236,
+      115236,
+      110471
+    ],
+    "cells": 73
+  }
+]

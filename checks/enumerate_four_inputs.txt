@@ -1,0 +1,5 @@
+n DU fs support_mask generator_word bijections_evaluated
+5 4 93188 0f 0e9d 472
+6 12 87350 1b 09f3 300
+7 32 82585 0f 0cf3 296
+8 48 87350 33 09f3 1984

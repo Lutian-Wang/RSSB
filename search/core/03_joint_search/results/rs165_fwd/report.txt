@@ -1,0 +1,6 @@
+permutation: yes, rotation-symmetric: yes, involution: no, fixed points: 2
+DU=8  max|W|=64  NL=96  min algebraic degree=6
+S: latency 165.371 ps (M1-M5), cells per coordinate 70, x8 = 560; critical path: NAND3-OAI21-OAI21-OAI21-OAI21
+S: NLDM STA (X1 cells, no buffering): ideal inputs 121.0 ps, inputs via BUF_X8 190.0 ps (PI fanout 111); area 685.3 GE, 560 cells
+results/rs165_fwd/rs165_fwd.v: 560 cells, mismatches vs table: 0/256
+results/rs165_fwd//result.res: DU=8 (#entries=132) NL=96 BU=26 deg(S)=6 deg(S^-1)=6 fixed=2

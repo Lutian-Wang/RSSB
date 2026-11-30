@@ -1,0 +1,4 @@
+anchors=14070 shard=0/1 assigned=14070 functions=422880 bound=93188 U=6 L=16
+done=16/14070 prefixes=17818 completions=16232 hit=0
+done=24/14070 prefixes=24822 completions=26225 hit=1
+END hit=1 completed_anchors=24 assigned=14070

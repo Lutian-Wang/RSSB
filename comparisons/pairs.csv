@@ -1,0 +1,14 @@
+reference,ours,reference_fs,ours_fs,delta_fs,involutive
+ras-6-d4,our-105952,118141,105952,-12189,No
+figure4-6-bridge,our-105952,297909,105952,-191957,No
+bdd-6-q2258,our-105952,427314,105952,-321362,No
+ras-6-d3,our-small-6,82585,82585,0,No
+bdd-7-x3,gold7,551304,213825,-337479,No
+ras-7-d4,our-109789,118141,109789,-8352,No
+ras-7-d3,our-small-7,82585,82585,0,No
+jia,our-180538,580675,180538,-400137,No
+figure4-8-feistel,our-invol,489304,175773,-313531,Yes
+misty-5-3-5,our-r2-152652,347409,152652,-194757,No
+figure4-8-bridge,our-r2-152652,347597,152652,-194945,No
+figure4-8-misty-balanced,our-r2-152652,279097,152652,-126445,No
+ras-8-d3,our-small-8,82585,87350,4765,No

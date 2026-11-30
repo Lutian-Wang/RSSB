@@ -1,0 +1,4 @@
+T=115236 conjugates=533376 words=267126 unknown coordinates per conjugate: 0 0 3 546 23581 509246
+physical 2.8s virtual_inputs=70696 orbit_mins=1135 pages=221869
+virtuals 3.5s pages=2069336
+END hit=1 scanned=14 total=533376 queries=19 new_yes=6 seconds=3.5

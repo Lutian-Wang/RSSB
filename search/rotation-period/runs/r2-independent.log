@@ -1,0 +1,23 @@
+largest support d5 complete, raw projections 40473
+largest support d6 complete, raw projections 54189
+largest support d9 complete, raw projections 93680
+largest support da complete, raw projections 107396
+largest support dc complete, raw projections 146887
+largest support e5 complete, raw projections 160603
+largest support e6 complete, raw projections 200094
+largest support e9 complete, raw projections 213810
+largest support ea complete, raw projections 254283
+largest support ec complete, raw projections 293774
+largest support f1 complete, raw projections 307490
+largest support f2 complete, raw projections 321206
+largest support f4 complete, raw projections 334922
+largest support f8 complete, raw projections 348638
+normalized words 21317928, restricted partitions 704
+restricted groups 100/704, bijections 50474033, DU<=42 0
+restricted groups 200/704, bijections 77138193, DU<=42 0
+restricted groups 300/704, bijections 77606393, DU<=42 0
+restricted groups 400/704, bijections 77625057, DU<=42 0
+restricted groups 500/704, bijections 77647941, DU<=42 0
+restricted groups 600/704, bijections 77659081, DU<=42 0
+restricted groups 700/704, bijections 78038397, DU<=42 0
+COMPLETE raw pairs=17169695401 raw bijective pairs=78038397 DU<=42=0

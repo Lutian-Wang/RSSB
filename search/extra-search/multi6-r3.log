@@ -1,0 +1,14 @@
+r 3 restart 50/650 best 20 feasible_records 1
+r 3 restart 100/650 best 16 feasible_records 9
+r 3 restart 150/650 best 16 feasible_records 12
+r 3 restart 200/650 best 16 feasible_records 18
+r 3 restart 250/650 best 16 feasible_records 27
+r 3 restart 300/650 best 16 feasible_records 41
+r 3 restart 350/650 best 16 feasible_records 50
+r 3 restart 400/650 best 16 feasible_records 58
+r 3 restart 450/650 best 16 feasible_records 69
+r 3 restart 500/650 best 16 feasible_records 73
+r 3 restart 550/650 best 16 feasible_records 76
+r 3 restart 600/650 best 16 feasible_records 84
+r 3 restart 650/650 best 16 feasible_records 97
+COMPLETE r=3 restarts=650 proposals_budget=2275000 best=16 feasible_records=97

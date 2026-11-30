@@ -1,0 +1,7 @@
+anchors=71 shard=0/1 assigned=71 functions=94670 bound=90539 U=6 L=16
+done=16/71 prefixes=5128 completions=2512 hit=0
+done=32/71 prefixes=9299 completions=9302 hit=0
+done=48/71 prefixes=13506 completions=11280 hit=0
+done=64/71 prefixes=16764 completions=13912 hit=0
+done=71/71 prefixes=18728 completions=17984 hit=0
+END hit=0 completed_anchors=71 assigned=71

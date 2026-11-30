@@ -1,0 +1,80 @@
+OpenSTA 3.1.0 GITDIR-NOT Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+TOP=bilgin_7bit_x3 drive=INV_X1 load=6.80092
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[4] (input port clocked by vclk)
+Endpoint: y[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            0.000    0.000 ^ input external delay
+     5   11.424    0.029    0.028    0.028 ^ x[4] (in)
+                   0.029    0.000    0.028 ^ g12/A (XOR2_X1)
+     4    9.323    0.057    0.089    0.117 ^ g12/Z (XOR2_X1)
+                   0.057    0.000    0.117 ^ g14/B (XOR2_X1)
+     2    4.727    0.036    0.070    0.187 ^ g14/Z (XOR2_X1)
+                   0.036    0.000    0.187 ^ g17/B (XOR2_X1)
+     3    6.959    0.046    0.078    0.265 ^ g17/Z (XOR2_X1)
+                   0.046    0.000    0.265 ^ g23/B (XOR2_X1)
+     1    0.975    0.018    0.049    0.314 ^ g23/Z (XOR2_X1)
+                   0.018    0.000    0.314 ^ g26/A2 (AND2_X1)
+     1    2.364    0.010    0.036    0.350 ^ g26/ZN (AND2_X1)
+                   0.010    0.000    0.350 ^ g69/B (XOR2_X1)
+     2    4.596    0.035    0.059    0.409 ^ g69/Z (XOR2_X1)
+                   0.035    0.000    0.409 ^ g70/B (XOR2_X1)
+     2    4.727    0.036    0.067    0.476 ^ g70/Z (XOR2_X1)
+                   0.036    0.000    0.476 ^ g75/B (XOR2_X1)
+     1    6.801    0.045    0.077    0.553 ^ g75/Z (XOR2_X1)
+                   0.045    0.000    0.553 ^ y[0] (out)
+                                     0.553   data arrival time
+
+                   0.000  100.000  100.000   clock vclk (rise edge)
+                            0.000  100.000   clock network delay (ideal)
+                            0.000  100.000   clock reconvergence pessimism
+                            0.000  100.000   output external delay
+                                   100.000   data required time
+---------------------------------------------------------------------------------
+                                   100.000   data required time
+                                    -0.553   data arrival time
+---------------------------------------------------------------------------------
+                                    99.447   slack (MET)
+
+
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[1] (input port clocked by vclk)
+Endpoint: y[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 v input external delay
+   0.021    0.021 v x[1] (in)
+   0.034    0.055 ^ g73/Z (XOR2_X1)
+   0.019    0.073 v g74/Z (XOR2_X1)
+   0.053    0.126 ^ g75/Z (XOR2_X1)
+   0.000    0.126 ^ y[0] (out)
+            0.126   data arrival time
+
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000   clock reconvergence pessimism
+   0.000    0.000   output external delay
+            0.000   data required time
+-----------------------------------------------------------
+            0.000   data required time
+           -0.126   data arrival time
+-----------------------------------------------------------
+            0.126   slack (MET)
+
+

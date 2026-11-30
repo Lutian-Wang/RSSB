@@ -1,0 +1,6 @@
+anchors=50 shard=0/1 assigned=50 functions=637096 bound=95349 U=4 L=16
+done=16/50 prefixes=22180 completions=105659 hit=0
+done=32/50 prefixes=44078 completions=161625 hit=0
+done=48/50 prefixes=66580 completions=194069 hit=0
+done=50/50 prefixes=68910 completions=245607 hit=0
+END hit=0 completed_anchors=50 assigned=50

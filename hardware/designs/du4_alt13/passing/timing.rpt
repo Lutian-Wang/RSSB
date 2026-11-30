@@ -1,0 +1,59 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : du4_alt13
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 15:56:02 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[3] (input port clocked by vclk)
+  Endpoint: y[7] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[3] (in)                                        0.0167    0.0156     0.0156 r
+  x[3] (net)                     1       6.2584              0.0000     0.0156 r
+  U70/ZN (INV_X4)                                  0.0069    0.0117     0.0273 f
+  n20 (net)                      2      11.4001              0.0000     0.0273 f
+  U71/ZN (INV_X4)                                  0.0087    0.0141     0.0414 r
+  n21 (net)                      6      10.2014              0.0000     0.0414 r
+  U87/ZN (INV_X1)                                  0.0082    0.0136     0.0550 f
+  n42 (net)                      4       6.1974              0.0000     0.0550 f
+  U100/ZN (INV_X1)                                 0.0207    0.0277     0.0828 r
+  n57 (net)                      4       8.0144              0.0000     0.0828 r
+  g721/ZN (OAI21_X1)                               0.0099    0.0210     0.1038 f
+  c7w71 (net)                    1       1.5583              0.0000     0.1038 f
+  g724/ZN (OAI21_X1)                               0.0179    0.0313     0.1351 r
+  c7w74 (net)                    1       1.5990              0.0000     0.1351 r
+  g729/ZN (NAND2_X1)                               0.0099    0.0178     0.1529 f
+  c7w79 (net)                    1       2.6996              0.0000     0.1529 f
+  g750/ZN (OAI21_X2)                               0.0179    0.0265     0.1794 r
+  c7w100 (net)                   1       3.1807              0.0000     0.1794 r
+  g751/ZN (OAI21_X2)                               0.0126    0.0245     0.2039 f
+  c7w101 (net)                   1       6.8009              0.0000     0.2039 f
+  y[7] (out)                                       0.0126    0.0000     0.2039 f
+  data arrival time                                                     0.2039
+
+  max_delay                                                  0.2040     0.2040
+  output external delay                                      0.0000     0.2040
+  data required time                                                    0.2040
+  -------------------------------------------------------------------------------
+  data required time                                                    0.2040
+  data arrival time                                                    -0.2039
+  -------------------------------------------------------------------------------
+  slack (MET)                                                           0.0001
+
+
+1

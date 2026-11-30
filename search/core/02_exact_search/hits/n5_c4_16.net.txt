@@ -1,0 +1,43 @@
+# n=5 latency=93.188 DU=4 L=16 NL=8 deg=3
+S 25 29 24 12 17 31 16 10 21 20 28 22 5 30 8 26 9 13 19 2 4 14 23 6 1 0 27 18 7 15 11 3
+COORD 0 g=f5471133 arrival=93.188 inputs: v0=x0 v1=x1 v2=x2 v3=x3 v4=x4 out=w7
+  w0 = INV(v1)
+  w1 = NAND2(v0,v1)
+  w2 = OAI21(v4,w0,w1)
+  w3 = NAND2(v2,v4)
+  w4 = NAND2(v0,v3)
+  w5 = OAI21(v1,w3,w4)
+  w6 = NAND3(v2,v3,v4)
+  w7 = OAI21(w2,w5,w6)
+COORD 1 g=fceca8a0 arrival=79.254 inputs: v0=x0 v1=x1 v2=x2 v3=x3 v4=x4 out=w4
+  w0 = NAND2(v1,v4)
+  w1 = NAND2(v0,v2)
+  w2 = NAND3(v2,v3,v4)
+  w3 = NAND3(v0,v1,v3)
+  w4 = NAND4(w0,w1,w2,w3)
+COORD 2 g=30f23f2a arrival=93.188 inputs: v0=x0 v1=x1 v2=x2 v3=x3 v4=x4 out=w7
+  w0 = NAND2(v1,v2)
+  w1 = OAI21(v0,v3,w0)
+  w2 = NAND2(v3,v4)
+  w3 = NAND2(v1,v4)
+  w4 = OAI21(v2,w2,w3)
+  w5 = INV(v3)
+  w6 = NAND3(v2,w5,v4)
+  w7 = OAI21(w1,w4,w6)
+COORD 3 g=6423e4af arrival=93.188 inputs: v0=x0 v1=x1 v2=x2 v3=x3 v4=x4 out=w7
+  w0 = INV(v3)
+  w1 = NAND2(v1,v4)
+  w2 = OAI21(v2,w0,w1)
+  w3 = INV(v2)
+  w4 = OAI21(v0,w3,w1)
+  w5 = INV(v0)
+  w6 = NAND3(v1,w5,v3)
+  w7 = OAI21(w2,w4,w6)
+COORD 4 g=0c44af77 arrival=93.188 inputs: v0=x0 v1=x1 v2=x2 v3=x3 v4=x4 out=w6
+  w0 = NAND2(v0,v1)
+  w1 = NAND2(v2,v3)
+  w2 = OAI21(v3,w0,w1)
+  w3 = INV(v4)
+  w4 = OAI21(v1,w3,w1)
+  w5 = NAND3(v0,w3,v3)
+  w6 = OAI21(w2,w4,w5)

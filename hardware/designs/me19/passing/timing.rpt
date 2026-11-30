@@ -1,0 +1,69 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : me19
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 15:56:23 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[2] (input port clocked by vclk)
+  Endpoint: y[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[2] (in)                                        0.0098    0.0083     0.0083 r
+  x[2] (net)                     1       3.2509              0.0000     0.0083 r
+  U22/ZN (INV_X2)                                  0.0061    0.0108     0.0191 f
+  n150 (net)                     2       7.2494              0.0000     0.0191 f
+  U13/ZN (INV_X4)                                  0.0077    0.0127     0.0317 r
+  n151 (net)                     2       8.6609              0.0000     0.0317 r
+  g5/Z (XOR2_X2)                                   0.0290    0.0546     0.0864 r
+  n5 (net)                       3       6.4273              0.0000     0.0864 r
+  g11/Z (XOR2_X1)                                  0.0420    0.0720     0.1583 r
+  n11 (net)                      2       6.0598              0.0000     0.1583 r
+  g12/Z (XOR2_X2)                                  0.0251    0.0573     0.2156 r
+  n12 (net)                      2       4.7676              0.0000     0.2156 r
+  g17/ZN (NAND2_X2)                                0.0138    0.0235     0.2391 f
+  n17 (net)                      3       8.5976              0.0000     0.2391 f
+  g49/Z (XOR2_X2)                                  0.0121    0.0542     0.2933 f
+  n49 (net)                      1       4.5009              0.0000     0.2933 f
+  g50/Z (XOR2_X2)                                  0.0166    0.0626     0.3559 f
+  n50 (net)                      3       8.8433              0.0000     0.3559 f
+  g51/ZN (NOR2_X4)                                 0.0136    0.0286     0.3845 r
+  n51 (net)                      1       4.8369              0.0000     0.3845 r
+  g52/ZN (XNOR2_X2)                                0.0241    0.0412     0.4257 r
+  n52 (net)                      4       5.7294              0.0000     0.4257 r
+  g56/Z (MUX2_X1)                                  0.0208    0.0816     0.5073 f
+  n56 (net)                      8      12.2336              0.0000     0.5073 f
+  g80/ZN (NAND2_X1)                                0.0155    0.0268     0.5342 r
+  n80 (net)                      1       4.3956              0.0000     0.5342 r
+  g81/Z (XOR2_X2)                                  0.0241    0.0498     0.5840 r
+  n81 (net)                      1       4.3305              0.0000     0.5840 r
+  g85/Z (XOR2_X2)                                  0.0298    0.0598     0.6438 r
+  n85 (net)                      1       6.8009              0.0000     0.6438 r
+  y[2] (out)                                       0.0298    0.0000     0.6438 r
+  data arrival time                                                     0.6438
+
+  max_delay                                                  0.6440     0.6440
+  output external delay                                      0.0000     0.6440
+  data required time                                                    0.6440
+  -------------------------------------------------------------------------------
+  data required time                                                    0.6440
+  data arrival time                                                    -0.6438
+  -------------------------------------------------------------------------------
+  slack (MET)                                                           0.0002
+
+
+1

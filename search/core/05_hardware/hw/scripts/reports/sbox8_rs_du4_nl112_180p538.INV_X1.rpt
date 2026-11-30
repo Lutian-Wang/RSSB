@@ -1,0 +1,79 @@
+OpenSTA 3.1.0 GITDIR-NOT Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+TOP=sbox8_rs_du4_nl112_180p538 drive=INV_X1 load=6.80092
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[5] (input port clocked by vclk)
+Endpoint: y[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            0.000    0.000 ^ input external delay
+   127  208.694    0.479    0.501    0.501 ^ x[5] (in)
+                   0.479    0.000    0.501 ^ g9/A (INV_X1)
+     9   13.748    0.102    0.058    0.559 v g9/ZN (INV_X1)
+                   0.102    0.000    0.559 v g68/B2 (OAI21_X1)
+     1    1.671    0.047    0.059    0.618 ^ g68/ZN (OAI21_X1)
+                   0.047    0.000    0.618 ^ g69/A (OAI21_X1)
+     1    1.502    0.016    0.026    0.643 v g69/ZN (OAI21_X1)
+                   0.016    0.000    0.643 v g70/A2 (NAND2_X1)
+     1    1.671    0.010    0.020    0.663 ^ g70/ZN (NAND2_X1)
+                   0.010    0.000    0.663 ^ g71/A (OAI21_X1)
+     1    1.558    0.009    0.018    0.681 v g71/ZN (OAI21_X1)
+                   0.009    0.000    0.681 v g106/B2 (OAI21_X1)
+     1    6.801    0.042    0.058    0.739 ^ g106/ZN (OAI21_X1)
+                   0.042    0.000    0.739 ^ y[0] (out)
+                                     0.739   data arrival time
+
+                   0.000  100.000  100.000   clock vclk (rise edge)
+                            0.000  100.000   clock network delay (ideal)
+                            0.000  100.000   clock reconvergence pessimism
+                            0.000  100.000   output external delay
+                                   100.000   data required time
+---------------------------------------------------------------------------------
+                                   100.000   data required time
+                                    -0.739   data arrival time
+---------------------------------------------------------------------------------
+                                    99.261   slack (MET)
+
+
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[5] (input port clocked by vclk)
+Endpoint: y[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 v input external delay
+   0.232    0.232 v x[5] (in)
+   0.053    0.285 ^ g74/ZN (NAND2_X1)
+   0.009    0.294 v g75/ZN (INV_X1)
+   0.019    0.313 ^ g76/ZN (OAI21_X1)
+   0.012    0.325 v g81/ZN (NAND2_X1)
+   0.025    0.350 ^ g105/ZN (OAI21_X1)
+   0.023    0.373 v g106/ZN (OAI21_X1)
+   0.000    0.373 v y[0] (out)
+            0.373   data arrival time
+
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000   clock reconvergence pessimism
+   0.000    0.000   output external delay
+            0.000   data required time
+-----------------------------------------------------------
+            0.000   data required time
+           -0.373   data arrival time
+-----------------------------------------------------------
+            0.373   slack (MET)
+
+

@@ -1,0 +1,9 @@
+anchors=101 shard=0/1 assigned=101 functions=8695 bound=87247 U=6 L=16
+done=16/101 prefixes=669 completions=4072 hit=0
+done=32/101 prefixes=1474 completions=4294 hit=0
+done=48/101 prefixes=2258 completions=4527 hit=0
+done=64/101 prefixes=3107 completions=4531 hit=0
+done=80/101 prefixes=4169 completions=6153 hit=0
+done=96/101 prefixes=4932 completions=6660 hit=0
+done=101/101 prefixes=5068 completions=6668 hit=0
+END hit=0 completed_anchors=101 assigned=101

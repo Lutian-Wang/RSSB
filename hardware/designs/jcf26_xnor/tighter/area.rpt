@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : jcf26
+Version: L-2016.03-SP1
+Date   : Sun Nov 22 12:09:48 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           16
+Number of nets:                          1537
+Number of cells:                         1529
+Number of combinational cells:           1529
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        164
+Number of references:                      16
+
+Combinational area:               1827.154012
+Buf/Inv area:                      134.330000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  1827.154012
+Total area:                 undefined
+1

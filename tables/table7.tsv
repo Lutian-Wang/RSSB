@@ -1,0 +1,14 @@
+reference	reference_triple	reference_ps	ours	our_triple	our_ps	delta_ps	involutive	reference_net	our_net
+ras-6-d4	4,16,2	118.141	our-105952	4,16,3	105.952	-12.189	No	comparisons/witnesses/ras-6-d4-net.json	comparisons/witnesses/our-105952-net.json
+figure4-6-bridge	4,16,2	297.909	our-105952	4,16,3	105.952	-191.957	No	comparisons/witnesses/figure4-6-bridge-net.json	comparisons/witnesses/our-105952-net.json
+bdd-6-q2258	4,16,2	427.314	our-105952	4,16,3	105.952	-321.362	No	comparisons/witnesses/bdd-6-q2258-net.json	comparisons/witnesses/our-105952-net.json
+ras-6-d3	16,32,2	82.585	our-small-6	16,32,2	82.585	0.000	No	comparisons/witnesses/ras-6-d3-net.json	comparisons/witnesses/our-small-6-net.json
+bdd-7-x3	2,16,2	551.304	gold7	2,16,2	213.825	-337.479	No	comparisons/witnesses/bdd-7-x3-net.json	comparisons/witnesses/gold7-net.json
+ras-7-d4	8,32,2	118.141	our-109789	8,32,2	109.789	-8.352	No	comparisons/witnesses/ras-7-d4-net.json	comparisons/witnesses/our-109789-net.json
+ras-7-d3	32,64,2	82.585	our-small-7	32,64,2	82.585	0.000	No	comparisons/witnesses/ras-7-d3-net.json	comparisons/witnesses/our-small-7-net.json
+jia	4,32,7	580.675	our-180538	4,32,7	180.538	-400.137	No	comparisons/witnesses/jia-net.json	comparisons/witnesses/our-180538-net.json
+figure4-8-feistel	8,64,3	489.304	our-invol	8,60,6	175.773	-313.531	Yes	comparisons/witnesses/figure4-8-feistel-net.json	comparisons/witnesses/our-invol-net.json
+misty-5-3-5	10,64,2	347.409	our-r2-152652	8,64,7	152.652	-194.757	No	comparisons/witnesses/misty-5-3-5-net.json	comparisons/witnesses/our-r2-152652-net.json
+figure4-8-bridge	16,64,3	347.597	our-r2-152652	8,64,7	152.652	-194.945	No	comparisons/witnesses/figure4-8-bridge-net.json	comparisons/witnesses/our-r2-152652-net.json
+figure4-8-misty-balanced	24,64,2	279.097	our-r2-152652	8,64,7	152.652	-126.445	No	comparisons/witnesses/figure4-8-misty-balanced-net.json	comparisons/witnesses/our-r2-152652-net.json
+ras-8-d3	64,128,2	82.585	our-small-8	48,128,3	87.350	4.765	No	comparisons/witnesses/ras-8-d3-net.json	comparisons/witnesses/our-small-8-net.json

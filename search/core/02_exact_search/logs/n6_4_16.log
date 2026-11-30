@@ -1,0 +1,27 @@
+n=6 class DU<=4 L<=16: 97027 5-var functions (linearity<=8), 582162 candidate coordinates on 24 levels up to 115.133 ps
+T=  93.188 cand<=T=      360 new=     360 reps=     1 done=1 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.420 cand<=T=     1080 new=     720 reps=     2 done=2 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.953 cand<=T=     1980 new=     900 reps=     4 done=4 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  99.186 cand<=T=     6300 new=    4320 reps=     9 done=9 bijections(L ok)=0 hits=0 EXHAUSTIVE [3.9s]
+T= 100.069 cand<=T=    22860 new=   16560 reps=    28 done=28 bijections(L ok)=0 hits=0 EXHAUSTIVE [25.6s]
+T= 101.187 cand<=T=    23220 new=     360 reps=     1 done=1 bijections(L ok)=0 hits=0 EXHAUSTIVE [28.4s]
+T= 101.302 cand<=T=    31860 new=    8640 reps=    14 done=14 bijections(L ok)=0 hits=0 EXHAUSTIVE [49.4s]
+T= 102.185 cand<=T=    32760 new=     900 reps=     3 done=3 bijections(L ok)=0 hits=0 EXHAUSTIVE [52.8s]
+T= 105.024 cand<=T=    34920 new=    2160 reps=     3 done=3 bijections(L ok)=0 hits=0 EXHAUSTIVE [56.0s]
+T= 105.952 cand<=T=    56610 new=   21690 reps=    34 done=3 bijections(L ok)=0 hits=0 partial [96.0s]
+T= 107.140 cand<=T=    72630 new=   16020 reps=    25 done=0 bijections(L ok)=0 hits=0 partial [136.0s]
+T= 108.068 cand<=T=    76650 new=    4020 reps=     7 done=0 bijections(L ok)=0 hits=0 partial [176.0s]
+T= 109.295 cand<=T=   102210 new=   25560 reps=    38 done=0 bijections(L ok)=0 hits=0 partial [216.1s]
+T= 109.789 cand<=T=   110490 new=    8280 reps=    15 done=1 bijections(L ok)=0 hits=0 partial [256.1s]
+T= 110.368 cand<=T=   110850 new=     360 reps=     1 done=0 bijections(L ok)=0 hits=0 partial [296.1s]
+T= 110.471 cand<=T=   145410 new=   34560 reps=    50 done=0 bijections(L ok)=0 hits=0 partial [336.1s]
+T= 111.022 cand<=T=   187530 new=   42120 reps=    60 done=0 bijections(L ok)=0 hits=0 partial [376.1s]
+T= 111.514 cand<=T=   194370 new=    6840 reps=    10 done=2 bijections(L ok)=1 hits=1 hit [400.8s]
+HIT n=6 class DU<=4 L<=16 at 111.514 ps: DU=4 L=16
+S 0 1 48 9 25 17 58 10 45 33 60 8 53 49 55 11 32 5 16 13 40 4 27 15 47 7 30 14 38 6 20 12 2 3 34 19 29 21 46 22 37 41 36 24 57 61 43 31 18 51 50 35 28 52 63 39 23 59 54 42 26 62 56 44
+C 0 t=111.514 g=03caf33a vars=01234
+C 1 t=97.420 g=7b8b7888 vars=12345
+C 2 t=99.186 g=9c9cfa50 vars=02345
+C 3 t=105.952 g=fa508dd8 vars=01235
+C 4 t=109.295 g=77b84474 vars=01245
+C 5 t=111.514 g=ee741174 vars=01345

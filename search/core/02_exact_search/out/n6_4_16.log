@@ -1,0 +1,10 @@
+n=6 class DU<=4 L<=16: 32755 5-var functions (linearity<=8), 196530 candidate coordinates on 19 levels up to 111.544 ps
+T= 105.952 cand<=T=    56610 new=   21690 reps=    34 done=27 bijections(L ok)=1 hits=1 hit [119.3s]
+HIT n=6 class DU<=4 L<=16 at 105.952 ps: DU=4 L=16
+S 0 2 8 18 1 9 40 56 32 34 49 35 13 5 61 37 4 19 12 3 6 27 46 43 33 50 48 51 15 22 62 55 16 20 42 54 17 29 10 30 24 28 59 47 21 25 23 11 36 53 14 7 38 63 44 45 41 60 26 31 39 58 52 57
+C 0 t=105.952 g=99aafc30 vars=01234
+C 1 t=97.420 g=3cccfa0a vars=01245
+C 2 t=97.420 g=6f6ac5c0 vars=02345
+C 3 t=105.952 g=afe450e4 vars=01235
+C 4 t=105.952 g=e27be248 vars=01345
+C 5 t=105.952 g=dd22b8b8 vars=12345

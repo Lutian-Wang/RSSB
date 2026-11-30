@@ -1,0 +1,13 @@
+anchors=169 shard=0/1 assigned=169 functions=4280 bound=82585 U=8 L=16
+done=16/169 prefixes=771 completions=9383 hit=0
+done=32/169 prefixes=1457 completions=16358 hit=0
+done=48/169 prefixes=2084 completions=31531 hit=0
+done=64/169 prefixes=2813 completions=69038 hit=0
+done=80/169 prefixes=3726 completions=77829 hit=0
+done=96/169 prefixes=4527 completions=171441 hit=0
+done=112/169 prefixes=5377 completions=178825 hit=0
+done=128/169 prefixes=6184 completions=183002 hit=0
+done=144/169 prefixes=7094 completions=237408 hit=0
+done=160/169 prefixes=8028 completions=244312 hit=0
+done=169/169 prefixes=8391 completions=246412 hit=0
+END hit=0 completed_anchors=169 assigned=169

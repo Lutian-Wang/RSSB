@@ -1,0 +1,10 @@
+n=6 class DU<=4 L<=16: 9435 5-var functions (linearity<=8), 56610 candidate coordinates on 10 levels up to 105.952 ps
+T=  93.188 cand<=T=      360 new=     360 reps=     1 done=1 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.420 cand<=T=     1080 new=     720 reps=     2 done=2 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  97.953 cand<=T=     1980 new=     900 reps=     4 done=4 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  99.186 cand<=T=     6300 new=    4320 reps=     9 done=9 bijections(L ok)=0 hits=0 EXHAUSTIVE [4.5s]
+T= 100.069 cand<=T=    22860 new=   16560 reps=    28 done=28 bijections(L ok)=0 hits=0 EXHAUSTIVE [30.8s]
+T= 101.187 cand<=T=    23220 new=     360 reps=     1 done=1 bijections(L ok)=0 hits=0 EXHAUSTIVE [34.1s]
+T= 101.302 cand<=T=    31860 new=    8640 reps=    14 done=14 bijections(L ok)=0 hits=0 EXHAUSTIVE [59.3s]
+T= 102.185 cand<=T=    32760 new=     900 reps=     3 done=3 bijections(L ok)=0 hits=0 EXHAUSTIVE [63.1s]
+T= 105.024 cand<=T=    34920 new=    2160 reps=     3 done=3 bijections(L ok)=0 hits=0 EXHAUSTIVE [67.1s]

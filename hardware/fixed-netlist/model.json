@@ -1,0 +1,91 @@
+[
+  {
+    "design": "r2_152652_844301",
+    "properties": [
+      8,
+      64,
+      7,
+      2,
+      false,
+      2
+    ],
+    "latency_fs": 152652,
+    "cells": 580,
+    "critical_output": 0,
+    "path": [
+      [
+        "x[0]",
+        "INV",
+        "w0"
+      ],
+      [
+        "w0",
+        "OAI21",
+        "w3"
+      ],
+      [
+        "w3",
+        "OAI21",
+        "w9"
+      ],
+      [
+        "w9",
+        "OAI21",
+        "w23"
+      ],
+      [
+        "w23",
+        "OAI21",
+        "w69"
+      ]
+    ],
+    "truth_table_sha256": "e524a1b1d6e9f32be4e10d77f3683638653fa64517759e292d564fe439a7ea7f"
+  },
+  {
+    "design": "id92_6366_rot1",
+    "properties": [
+      4,
+      32,
+      7,
+      1,
+      true,
+      2
+    ],
+    "latency_fs": 180538,
+    "cells": 1128,
+    "critical_output": 0,
+    "path": [
+      [
+        "x[1]",
+        "INV",
+        "w3"
+      ],
+      [
+        "w3",
+        "OAI21",
+        "w4"
+      ],
+      [
+        "w4",
+        "OAI21",
+        "w7"
+      ],
+      [
+        "w7",
+        "OAI21",
+        "w25"
+      ],
+      [
+        "w25",
+        "NAND2",
+        "w50"
+      ],
+      [
+        "w50",
+        "OAI21",
+        "w140"
+      ]
+    ],
+    "truth_table_sha256": "a48d6e7cbc251891337079e2527393d28e99f65c44f659e398d453b76e3ad449"
+  }
+]

@@ -1,0 +1,7 @@
+r=8 restart=5/35 proposals=9774 accepted=733 best DU=46 solver solutions=10420
+r=8 restart=10/35 proposals=22094 accepted=1464 best DU=44 solver solutions=23307
+r=8 restart=15/35 proposals=33271 accepted=2212 best DU=40 solver solutions=35150
+r=8 restart=20/35 proposals=45142 accepted=2925 best DU=40 solver solutions=47557
+r=8 restart=25/35 proposals=56660 accepted=3668 best DU=40 solver solutions=59580
+r=8 restart=30/35 proposals=66381 accepted=4394 best DU=40 solver solutions=69975
+r=8 restart=35/35 proposals=76438 accepted=5070 best DU=40 solver solutions=80685

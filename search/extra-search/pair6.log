@@ -1,0 +1,7 @@
+support 62 prefixes 5070 high_free_skips 438 best 16
+support 61 prefixes 10957 high_free_skips 2392 best 16
+support 59 prefixes 17800 high_free_skips 2941 best 16
+support 55 prefixes 23687 high_free_skips 4895 best 16
+support 47 prefixes 30530 high_free_skips 5444 best 16
+support 31 prefixes 36417 high_free_skips 7398 best 16
+COMPLETE prefixes=36417 skipped_free_over_12=7398 assignments=2275335 involutions_before_cost=4551 fully_scored=4248 best=16

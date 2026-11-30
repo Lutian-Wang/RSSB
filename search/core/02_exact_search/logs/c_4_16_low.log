@@ -1,0 +1,9 @@
+class DU<=4 L<=16: 19283033 candidate coordinates (balanced, linearity<=16, f(0)=0) on 45 levels, library up to 115.133 ps
+T=  60.537 cand<=T=      190 new=     190 reps=     4 nodes=3592 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  65.302 cand<=T=      340 new=     150 reps=     2 nodes=1582 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  73.301 cand<=T=      520 new=     180 reps=     3 nodes=16788 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  79.254 cand<=T=      730 new=     210 reps=     4 nodes=7605 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  82.585 cand<=T=     3490 new=    2760 reps=    31 nodes=8617208 bijections(L ok)=23 hits=0 EXHAUSTIVE [0.3s]
+T=  84.701 cand<=T=     4525 new=    1035 reps=    12 nodes=5225483 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.6s]
+T=  87.247 cand<=T=     6495 new=    1970 reps=    24 nodes=15995163 bijections(L ok)=0 hits=0 EXHAUSTIVE [1.4s]
+NO S-box of class DU<=4 L<=16 with latency <= 87.300 ps (exhaustive)

@@ -1,0 +1,9 @@
+Loaded 28126395 records; one CPU thread.
+83328 input matrices x 32 translations = 2666496 per affine class
+exponent	<= 105.706 ps	<= 110.470 ps	<= 110.471 ps
+3	0	0	155
+5	0	0	0
+7	0	0	0
+11	0	0	0
+15	0	0	0
+Elapsed seconds: 5.951799

@@ -1,0 +1,5 @@
+n	DU	L	dmin	model_ps	generator	support_mask	netlist	truth
+5	4	16	3	93.188	0e9d	0f	tables/witnesses/four-input-n5.json	tables/truth/four-input-n5.hex
+6	12	32	3	87.350	09f3	1b	tables/witnesses/four-input-n6.json	tables/truth/four-input-n6.hex
+7	32	64	2	82.585	0cf3	0f	tables/witnesses/four-input-n7.json	tables/truth/four-input-n7.hex
+8	48	128	3	87.350	09f3	33	tables/witnesses/four-input-n8.json	tables/truth/four-input-n8.hex

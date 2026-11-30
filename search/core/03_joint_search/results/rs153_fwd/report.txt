@@ -1,0 +1,6 @@
+permutation: yes, rotation-symmetric: yes, involution: no, fixed points: 2
+DU=8  max|W|=64  NL=96  min algebraic degree=6
+S: latency 152.652 ps (M1-M5), cells per coordinate 48, x8 = 384; critical path: INV-OAI21-OAI21-OAI21-OAI21
+S: NLDM STA (X1 cells, no buffering): ideal inputs 125.9 ps, inputs via BUF_X8 165.9 ps (PI fanout 49); area 442.7 GE, 384 cells
+results/rs153_fwd/rs153_fwd.v: 384 cells, mismatches vs table: 0/256
+results/rs153_fwd//result.res: DU=8 (#entries=137) NL=96 BU=32 deg(S)=6 deg(S^-1)=6 fixed=2

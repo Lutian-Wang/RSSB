@@ -1,0 +1,11 @@
+round 1/10 parents=96 retained=9763 supports=43008 consistent=4321 words=3107670 distinct=198223 accepted=10086 best=32
+round 2/10 parents=96 retained=6780 supports=86016 consistent=7985 words=5817050 distinct=380820 accepted=16866 best=32
+round 3/10 parents=96 retained=5545 supports=129024 consistent=11716 words=7453803 distinct=532140 accepted=22411 best=32
+round 4/10 parents=96 retained=5435 supports=172032 consistent=15712 words=8966114 distinct=673577 accepted=27846 best=32
+round 5/10 parents=96 retained=6663 supports=215040 consistent=19725 words=10318418 distinct=822040 accepted=34509 best=32
+round 6/10 parents=96 retained=5823 supports=258048 consistent=23434 words=11540860 distinct=940909 accepted=40332 best=32
+round 7/10 parents=96 retained=5326 supports=301056 consistent=27004 words=12671389 distinct=1043232 accepted=45658 best=32
+round 8/10 parents=96 retained=4903 supports=344064 consistent=30536 words=13736425 distinct=1140013 accepted=50561 best=32
+round 9/10 parents=96 retained=4903 supports=387072 consistent=34196 words=14928599 distinct=1234586 accepted=55464 best=32
+round 10/10 parents=96 retained=5117 supports=430080 consistent=37917 words=16058548 distinct=1335574 accepted=60581 best=32
+COMPLETE

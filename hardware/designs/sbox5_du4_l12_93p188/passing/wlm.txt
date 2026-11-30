@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : design
+Design : sbox5_du4_l12_93p188
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:53:02 2026
+****************************************
+
+Design allows ideal nets on clock nets.
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Local Link Library:
+
+    {/home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db}
+
+Flip-Flop Types:
+
+    No flip-flop types specified.
+
+Latch Types:
+
+    No latch types specified.
+
+Operating Conditions:
+
+
+    Operating Condition Name : typical
+    Library : NangateOpenCellLibrary
+    Process :   1.00
+    Temperature :  25.00
+    Voltage :   1.10
+    Interconnect Model : balanced_tree
+
+Wire Loading Model:
+
+    No wire loading specified.
+
+
+Wire Loading Model Mode: top.
+
+Timing Ranges:
+
+    No timing ranges specified.
+
+Pin Input Delays:
+
+    None specified.
+
+Pin Output Delays:
+
+    None specified.
+
+Disabled Timing Arcs:
+
+    No arcs disabled.
+
+Required Licenses:
+
+    None Required
+
+Design Parameters:
+
+    None specified.
+1
+

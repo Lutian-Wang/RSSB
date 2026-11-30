@@ -1,0 +1,69 @@
+OpenSTA 3.1.0 GITDIR-NOT Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+TOP=sbox5_du6_84p701 drive=INV_X1 load=6.80092
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[4] (input port clocked by vclk)
+Endpoint: y[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            0.000    0.000 ^ input external delay
+     7   11.550    0.029    0.028    0.028 ^ x[4] (in)
+                   0.029    0.000    0.028 ^ g3/A (INV_X1)
+     1    1.502    0.008    0.009    0.037 v g3/ZN (INV_X1)
+                   0.008    0.000    0.037 v g4/A2 (NAND2_X1)
+     1    1.650    0.009    0.016    0.053 ^ g4/ZN (NAND2_X1)
+                   0.009    0.000    0.053 ^ g5/A3 (NAND3_X1)
+     1    6.801    0.023    0.036    0.089 v g5/ZN (NAND3_X1)
+                   0.023    0.000    0.089 v y[0] (out)
+                                     0.089   data arrival time
+
+                   0.000  100.000  100.000   clock vclk (rise edge)
+                            0.000  100.000   clock network delay (ideal)
+                            0.000  100.000   clock reconvergence pessimism
+                            0.000  100.000   output external delay
+                                   100.000   data required time
+---------------------------------------------------------------------------------
+                                   100.000   data required time
+                                    -0.089   data arrival time
+---------------------------------------------------------------------------------
+                                    99.911   slack (MET)
+
+
+Warning 503: sta_one.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: x[1] (input port clocked by vclk)
+Endpoint: y[2] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 v input external delay
+   0.013    0.013 v x[1] (in)
+   0.017    0.030 ^ g12/ZN (NAND3_X1)
+   0.033    0.063 v g17/ZN (NAND3_X1)
+   0.000    0.063 v y[2] (out)
+            0.063   data arrival time
+
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000   clock reconvergence pessimism
+   0.000    0.000   output external delay
+            0.000   data required time
+-----------------------------------------------------------
+            0.000   data required time
+           -0.063   data arrival time
+-----------------------------------------------------------
+            0.063   slack (MET)
+
+

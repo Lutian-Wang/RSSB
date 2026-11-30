@@ -1,0 +1,3 @@
+PASS: replayed both X1 Verilog netlists on all 256 inputs with the M1-M5 cell model.
+S: 856 cells, 180.538 ps; S^-1: 880 cells, 182.654 ps.
+PASS: both compositions are identity. The real inverse wiring rotates id 962 outputs left by 3 bits.

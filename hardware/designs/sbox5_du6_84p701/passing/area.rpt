@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox5_du6_84p701
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:52:54 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           10
+Number of nets:                            50
+Number of cells:                           45
+Number of combinational cells:             45
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         25
+Number of references:                       7
+
+Combinational area:                 40.964000
+Buf/Inv area:                       17.822000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                    40.964000
+Total area:                 undefined
+1

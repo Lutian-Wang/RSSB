@@ -1,0 +1,14 @@
+module	drive	data_arrival_ns
+sbox5_ab_110p471	INV_X1	0.158
+sbox5_du4_l12_93p188	INV_X1	0.142
+sbox5_du4_l16_93p188	INV_X1	0.129
+sbox5_du6_84p701	INV_X1	0.089
+sbox7_rs_du8_109p789	INV_X1	0.151
+sbox8_rs_du4_nl112_180p538	INV_X1	0.739
+sbox8_rs_du4_nl112_inverse_182p654	INV_X1	0.728
+bilgin_5bit_fides	INV_X1	0.441
+bilgin_5bit_x3	INV_X1	0.406
+bilgin_5bit_x5	INV_X1	0.388
+bilgin_6bit_q2258	INV_X1	0.429
+bilgin_6bit_q2263	INV_X1	0.416
+bilgin_7bit_x3	INV_X1	0.553

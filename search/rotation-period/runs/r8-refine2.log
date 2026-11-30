@@ -1,0 +1,19 @@
+round 1/18 parents=192 retained=20159 supports=86016 consistent=8973 words=5750111 distinct=398340 accepted=20693 best=32
+round 2/18 parents=192 retained=14403 supports=172032 consistent=16394 words=11197753 distinct=774598 accepted=35096 best=32
+round 3/18 parents=192 retained=20415 supports=258048 consistent=24103 words=16363773 distinct=1147426 accepted=55511 best=32
+round 4/18 parents=192 retained=28279 supports=344064 consistent=32536 words=22704529 distinct=1605408 accepted=83790 best=32
+round 5/18 parents=192 retained=27945 supports=430080 consistent=40552 words=29493518 distinct=2050066 accepted=111735 best=32
+round 6/18 parents=192 retained=17177 supports=516096 consistent=48180 words=36918551 distinct=2450727 accepted=128912 best=32
+round 7/18 parents=192 retained=21020 supports=602112 consistent=55702 words=44283197 distinct=2853439 accepted=149932 best=32
+round 8/18 parents=192 retained=21866 supports=688128 consistent=63163 words=52097489 distinct=3315427 accepted=171798 best=32
+round 9/18 parents=192 retained=21601 supports=774144 consistent=70578 words=59308383 distinct=3733579 accepted=193399 best=32
+round 10/18 parents=192 retained=17905 supports=860160 consistent=77853 words=66738674 distinct=4140959 accepted=211304 best=32
+round 11/18 parents=192 retained=20104 supports=946176 consistent=84978 words=73882559 distinct=4521068 accepted=231408 best=32
+round 12/18 parents=192 retained=23766 supports=1032192 consistent=91857 words=80741583 distinct=4873060 accepted=255174 best=32
+round 13/18 parents=192 retained=29669 supports=1118208 consistent=99005 words=87832217 distinct=5282549 accepted=284843 best=32
+round 14/18 parents=192 retained=27614 supports=1204224 consistent=106303 words=95223668 distinct=5694460 accepted=312457 best=32
+round 15/18 parents=192 retained=24310 supports=1290240 consistent=113712 words=102654820 distinct=6097941 accepted=336767 best=32
+round 16/18 parents=192 retained=25388 supports=1376256 consistent=121088 words=109694906 distinct=6553347 accepted=362155 best=32
+round 17/18 parents=192 retained=18526 supports=1462272 consistent=128571 words=116977225 distinct=7000564 accepted=380681 best=32
+round 18/18 parents=192 retained=22911 supports=1548288 consistent=136088 words=124403863 distinct=7450043 accepted=403592 best=32
+COMPLETE

@@ -1,0 +1,6 @@
+# Precomputed 5-input binary caches (>100 MB GitHub limit; rebuild via lib5.cpp / bottom5.cpp)
+search/core/02_exact_search/out/l115.bin
+search/extra-search/bottom99.bin
+
+__pycache__/
+*.pyc

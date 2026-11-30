@@ -1,0 +1,44 @@
+mask 1f complete uniform=13716 partitions=13705
+mask 2f complete uniform=27432 partitions=27184
+mask 37 complete uniform=66923 partitions=65774
+mask 3b complete uniform=106414 partitions=103658
+mask 3d complete uniform=120130 partitions=116689
+mask 3e complete uniform=133846 partitions=129720
+mask 57 complete uniform=174319 partitions=162088
+mask 5b complete uniform=188035 partitions=175319
+mask 5e complete uniform=201751 partitions=188350
+mask 67 complete uniform=241242 partitions=226802
+mask 6b complete uniform=254958 partitions=239923
+mask 6e complete uniform=294449 partitions=277669
+mask 7a complete uniform=308165 partitions=290700
+mask ab complete uniform=348638 partitions=322978
+projection pool complete; 704 short classes; 13337954753 partition pairs survive the 16-input check
+25/704 short classes, 6239492715/13337954753 pairs, best 44
+50/704 short classes, 6460993927/13337954753 pairs, best 44
+75/704 short classes, 6616378679/13337954753 pairs, best 44
+100/704 short classes, 6758878371/13337954753 pairs, best 44
+125/704 short classes, 6894212667/13337954753 pairs, best 44
+150/704 short classes, 11214728529/13337954753 pairs, best 44
+175/704 short classes, 11375442393/13337954753 pairs, best 44
+200/704 short classes, 11498498561/13337954753 pairs, best 44
+225/704 short classes, 11564180089/13337954753 pairs, best 44
+250/704 short classes, 11799111961/13337954753 pairs, best 44
+275/704 short classes, 12346531913/13337954753 pairs, best 44
+300/704 short classes, 12438012465/13337954753 pairs, best 44
+325/704 short classes, 12475379681/13337954753 pairs, best 44
+350/704 short classes, 12530060025/13337954753 pairs, best 44
+375/704 short classes, 12551374097/13337954753 pairs, best 44
+400/704 short classes, 12566861273/13337954753 pairs, best 44
+425/704 short classes, 12584153057/13337954753 pairs, best 44
+450/704 short classes, 12605896665/13337954753 pairs, best 44
+475/704 short classes, 12621518329/13337954753 pairs, best 44
+500/704 short classes, 12631955609/13337954753 pairs, best 44
+525/704 short classes, 12658029841/13337954753 pairs, best 44
+550/704 short classes, 12676451201/13337954753 pairs, best 44
+575/704 short classes, 12699370881/13337954753 pairs, best 44
+600/704 short classes, 12708893545/13337954753 pairs, best 44
+625/704 short classes, 12909387761/13337954753 pairs, best 44
+650/704 short classes, 13330897833/13337954753 pairs, best 44
+675/704 short classes, 13337954753/13337954753 pairs, best 44
+700/704 short classes, 13337954753/13337954753 pairs, best 44
+COMPLETE Fs=115200 pairs=13337954753 of 13337954753 compatible=7521213 full maps scored=40603396 best=44

@@ -1,0 +1,7 @@
+5-bit U=4 L=16 coverage OK, all lower layers excluded, first hit 97953 fs
+5-bit U=4 L=12 coverage OK, all lower layers excluded, first hit 100069 fs
+5-bit APN, only possible new last-gate arrival in (115200,115236] fs is 115236 fs
+5-bit power classes x^3,x^5,x^7,x^11,x^15 have absolute Walsh maxima [8, 8, 8, 8, 12]
+1024 representatives, 8192 output rotations, 32 eligible representatives, 64 involutions, histogram {2: 32, 18: 32}
+3173 completed restarts, 30 joint trials, 22 HDL netlists, 2376 exhaustive input comparisons
+new r=2 inverse truth-table properties [DU,L,dmin,r,involutive,FP] [8, 64, 7, 2, False, 2]

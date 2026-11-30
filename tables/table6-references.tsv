@@ -1,0 +1,9 @@
+reference	design	n	U	Lambda	triple	model_ps	collection_member	line	input_xor	output_xor	netlist	truth
+Ras22	ras3du2	3	2	4	2,4,2	60.537	Results/S3/S3D3C1_L4U2.txt	1	2	4	comparisons/table6/ras3du2-net.json	tables/truth/ras3du2.hex
+Ras22	ras4du4	4	4	8	4,8,3	82.585	Results/S4/S4D3C2_L8U4.txt	19	2	9	comparisons/table6/ras4du4-net.json	tables/truth/ras4du4.hex
+JCL25	jcl4du4	4	4	8	4,8,3	87.350	JCL25-12GE.txt	435	2	10	comparisons/table6/jcl4du4-net.json	tables/truth/jcl4du4.hex
+Ras22	ras4du8	4	8	16	8,16,1	60.537	Results/S4/S4D3C3_L16U8.txt	1	0	5	comparisons/table6/ras4du8-net.json	tables/truth/ras4du8.hex
+Ras22	ras5du8	5	8	16	8,16,2	82.585	Results/S5/S5D3C-_L16U6+8.txt	335	0	27	comparisons/table6/ras5du8-net.json	tables/truth/ras5du8.hex
+Ras22	ras5du6	5	6	16	6,16,2	84.701	Results/S5/S5D3C-_L16U6+8.txt	431	11	23	comparisons/table6/ras5du6-net.json	tables/truth/ras5du6.hex
+Ras22	ras5du4	5	4	16	4,12,4	111.022	Results/S5/S5D4C6_L16U4.txt	45732	16	16	comparisons/table6/ras5du4-net.json	tables/truth/ras5du4.hex
+Ras22	ras5du2	5	2	8	2,8,2	110.471	Results/S5/S5D4C8_L8U2.txt	2506	1	6	comparisons/table6/ras5du2-net.json	tables/truth/ras5du2.hex

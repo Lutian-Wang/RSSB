@@ -1,0 +1,6 @@
+N 5
+C 0 g=0ab8eecc vars=01234
+C 1 g=fceca8a0 vars=01234
+C 2 g=30f23f2a vars=01234
+C 3 g=9bdc1b50 vars=01234
+C 4 g=f3bb5088 vars=01234

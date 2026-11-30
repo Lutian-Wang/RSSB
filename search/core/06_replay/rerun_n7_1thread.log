@@ -1,0 +1,26 @@
+n=7 balanced generators=7215581 subset classes=3
+n=7 bijective RSSBs with <=5-input generator: 681
+n=7 DU=8 L=32 NL=48 deg=2 minLat=109.789 count=6 gen=af9c9c50 vars=01236
+n=7 DU=20 L=64 NL=32 deg=2 minLat=95.304 count=12 gen=acff0c50 vars=01246
+n=7 DU=22 L=64 NL=32 deg=3 minLat=97.953 count=12 gen=acff5c00 vars=01246
+n=7 DU=24 L=64 NL=32 deg=4 minLat=100.069 count=18 gen=83d6d2d2 vars=01236
+n=7 DU=26 L=64 NL=32 deg=4 minLat=102.185 count=12 gen=a999cccc vars=01246
+n=7 DU=28 L=64 NL=32 deg=3 minLat=97.953 count=18 gen=898ab9ba vars=01236
+n=7 DU=28 L=64 NL=32 deg=4 minLat=105.952 count=12 gen=898ab3ba vars=01236
+n=7 DU=30 L=64 NL=32 deg=3 minLat=105.952 count=6 gen=a5a6a9aa vars=01236
+n=7 DU=32 L=64 NL=32 deg=2 minLat=82.585 count=72 gen=9999cccc vars=01236
+n=7 DU=34 L=64 NL=32 deg=3 minLat=105.952 count=6 gen=aa56aaa6 vars=01236
+n=7 DU=34 L=80 NL=24 deg=4 minLat=93.188 count=36 gen=99cc9ccc vars=01346
+n=7 DU=36 L=80 NL=24 deg=4 minLat=93.188 count=48 gen=87f0f0f0 vars=01236
+n=7 DU=38 L=80 NL=24 deg=4 minLat=93.188 count=42 gen=99aa9aaa vars=01346
+n=7 DU=40 L=80 NL=24 deg=4 minLat=105.952 count=6 gen=a5aaa5a6 vars=01246
+n=7 DU=44 L=80 NL=24 deg=4 minLat=95.304 count=6 gen=999a9a9a vars=01236
+n=7 DU=44 L=128 NL=0 deg=1 minLat=97.953 count=12 gen=a232ae3e vars=01236
+n=7 DU=54 L=96 NL=16 deg=3 minLat=87.350 count=108 gen=99cccccc vars=01246
+n=7 DU=56 L=96 NL=16 deg=3 minLat=87.350 count=72 gen=9aaa9aaa vars=01236
+n=7 DU=72 L=112 NL=8 deg=4 minLat=93.188 count=36 gen=a9aaaaaa vars=01236
+n=7 DU=74 L=112 NL=8 deg=4 minLat=93.188 count=30 gen=a9aaaaaa vars=01346
+n=7 DU=76 L=112 NL=8 deg=4 minLat=93.188 count=36 gen=9aaaaaaa vars=01236
+n=7 DU=78 L=112 NL=8 deg=4 minLat=93.188 count=36 gen=9aaaaaaa vars=01246
+n=7 DU=128 L=96 NL=16 deg=3 minLat=109.789 count=6 gen=833e833e vars=01246
+n=7 DU=128 L=128 NL=0 deg=1 minLat=0.000 count=33 gen=aaaaaaaa vars=01236

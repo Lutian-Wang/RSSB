@@ -1,0 +1,156 @@
+[
+  {
+    "name": "id774_6366_rot3",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 180538,
+    "lut_sha256": "f9e56a8da7d5c8a6302bbd5d6b29768ae1d270b647dc5f585b80ed69a4a75536"
+  },
+  {
+    "name": "id774_6366_rot7",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 180538,
+    "lut_sha256": "3c638e18654436ee1acbe9bf4f6041b62be2214f8807c163d70902704eeb887a"
+  },
+  {
+    "name": "id92_6366_rot1",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 180538,
+    "lut_sha256": "a48d6e7cbc251891337079e2527393d28e99f65c44f659e398d453b76e3ad449"
+  },
+  {
+    "name": "id92_6366_rot5",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 180538,
+    "lut_sha256": "1ece9a27f38710c08e327b081cba15fcace467f7d1ca1e2aa80bd12588e8a57f"
+  },
+  {
+    "name": "r2_150003_840014",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 150003,
+    "lut_sha256": "53b7e530a03c4fe303699b39ce45fcfce05da049cfa9c00bc6ca843198d7724a"
+  },
+  {
+    "name": "r2_152652_842936",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 152652,
+    "lut_sha256": "d005c7c6b45f8c54b8c802450e0ca2d07ad26255a64e10ba8f140d20eb3749b4"
+  },
+  {
+    "name": "r2_152652_844301",
+    "inputs_checked": 256,
+    "iverilog": true,
+    "delay_fs": 152652,
+    "lut_sha256": "e524a1b1d6e9f32be4e10d77f3683638653fa64517759e292d564fe439a7ea7f"
+  },
+  {
+    "name": "i3_u2_l4",
+    "inputs_checked": 8,
+    "iverilog": true,
+    "delay_fs": 73301,
+    "lut_sha256": "38c6c8bc068b3cea7a8d9b94460010145f2b3a49fa8a25916be41e341a38b622"
+  },
+  {
+    "name": "i4_u8_l16",
+    "inputs_checked": 16,
+    "iverilog": true,
+    "delay_fs": 65302,
+    "lut_sha256": "54bbb8896e95cd10b47600080113dd82006824a50313600f641017f85eaa59fa"
+  },
+  {
+    "name": "i4_u4_l8",
+    "inputs_checked": 16,
+    "iverilog": true,
+    "delay_fs": 82585,
+    "lut_sha256": "af3322012aeeaa064697d722c0a110b49390b3ff247592640c1b1086742e28f5"
+  },
+  {
+    "name": "i4_u6_l8",
+    "inputs_checked": 16,
+    "iverilog": true,
+    "delay_fs": 82585,
+    "lut_sha256": "af3322012aeeaa064697d722c0a110b49390b3ff247592640c1b1086742e28f5"
+  },
+  {
+    "name": "i4_u4_l8_degree3",
+    "inputs_checked": 16,
+    "iverilog": true,
+    "delay_fs": 87247,
+    "lut_sha256": "ad497b0441f4a5a21ca7580b46cfd1fdc6bedb22d5e16a8c63ca91ae0932e118"
+  },
+  {
+    "name": "i5_u8_l16",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 87350,
+    "lut_sha256": "c77a3e84e9f1ef54cb6352190984311c2792aba07398a418ed8ec5bd00e31f40"
+  },
+  {
+    "name": "i5_u6_l16",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 93188,
+    "lut_sha256": "e8c43e8f1f9e4a8e9aeca7d4d30cd5becbb0454261733573f56b57fa876ea39c"
+  },
+  {
+    "name": "i5_u4_l12",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 100069,
+    "lut_sha256": "88960ab19471c0b612269b1083b47e1b93276971f7f7ad3ca5a084695427da90"
+  },
+  {
+    "name": "i5_u4_l16",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 97953,
+    "lut_sha256": "fbdfef27d12e5efc607c7e45efd2fc80ab8ebf5921f8d65b2ac6ec8afadc856e"
+  },
+  {
+    "name": "i6_r1",
+    "inputs_checked": 64,
+    "iverilog": true,
+    "delay_fs": 84701,
+    "lut_sha256": "21adeceeb74d08c6998e7459a0b402cea116ee4653a1eb21a07de17c59f6735c"
+  },
+  {
+    "name": "i7_r1",
+    "inputs_checked": 128,
+    "iverilog": true,
+    "delay_fs": 111022,
+    "lut_sha256": "e4682748819198e4a900b3a20fbe5752f21f907a291d067b06cd8b9170b93d5c"
+  },
+  {
+    "name": "i6_r2",
+    "inputs_checked": 64,
+    "iverilog": true,
+    "delay_fs": 82585,
+    "lut_sha256": "421425066ef3ddb4d4acabf459212fd4eef535f5b349966ac9714e37664d2dfd"
+  },
+  {
+    "name": "i6_r3",
+    "inputs_checked": 64,
+    "iverilog": true,
+    "delay_fs": 73301,
+    "lut_sha256": "f8db0ce35fd78eac5b2d0b65d08c00e942b76a4b721b4baf5b36a6000a9d2935"
+  },
+  {
+    "name": "i5_apn_inverse",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 143122,
+    "lut_sha256": "d8a7937fd2bb8b668b010966a48535242d0d8e834bf8f5fbcb3aeb0e07fb1837"
+  },
+  {
+    "name": "i5_apn_exact",
+    "inputs_checked": 32,
+    "iverilog": true,
+    "delay_fs": 115236,
+    "lut_sha256": "74dd17191090abe9b8e2f824c73f0a5ad3aefdeaabb9d5bfaa9bb58da71d5810"
+  }
+]

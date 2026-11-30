@@ -1,0 +1,18 @@
+# rs154_fwd: S(x) for x = 0x00..0xFF (row = high nibble)
+00 a2 45 c3 8a ab 87 81 15 27 57 63 0f 2f 03 23
+2a 11 4e c1 ae d7 c6 c5 1e 1f 5e 29 06 7f 46 6b
+54 e4 22 e3 9c a6 83 82 5d 35 af a5 8d a7 8b a3
+3c 1c 3e 77 bc 16 52 13 0c 14 fe bd 8c e6 d6 f9
+a8 ea c9 cb 44 f5 c7 df 39 a9 4d e9 07 85 05 b9
+ba 7d 6a 61 5f 55 4b 43 1b 2d 4f 01 17 0d 47 21
+78 6c 38 25 7c b4 ee b7 79 3d 2c 20 a4 04 26 b2
+18 5c 28 31 fd 34 7b 33 19 1d cd 95 ad 84 f3 b3
+51 e1 d5 c0 93 b1 97 91 88 e0 eb e2 8f 94 bf b5
+72 f1 53 41 9a d2 d3 d1 0e bb 0b 89 0a de 73 fc
+75 e5 fa ef d4 f4 c2 dc be b0 aa a1 96 80 86 90
+36 92 5a db 9e 10 02 59 2e 98 1a 99 8e ca 42 d9
+f0 60 d8 c8 70 71 4a da f8 a0 69 e8 dd c4 6f 7e
+f2 f7 7a 6e 58 d0 40 48 49 ed 08 ac 4c cc 65 ec
+30 64 b8 6d 50 74 62 3f fb 37 68 24 f6 56 66 76
+32 b6 3a 9f 9b 12 2b 3b 5b cf 09 9d e7 ce 67 ff
+# rotation-symmetric: S(rotl(x,1)) = rotl(S(x),1); y[i] = f(rotr(x,i))

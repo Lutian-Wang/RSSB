@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : sbox5_du4_l12_93p188
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:53:05 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[3] (input port clocked by vclk)
+  Endpoint: y[4] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[3] (in)                                        0.0211    0.0202     0.0202 r
+  x[3] (net)                     4       8.1783              0.0000     0.0202 r
+  U5/ZN (INV_X2)                                   0.0085    0.0137     0.0339 f
+  n7 (net)                       2       7.2494              0.0000     0.0339 f
+  U4/ZN (INV_X4)                                   0.0088    0.0147     0.0486 r
+  n2 (net)                       6       9.9585              0.0000     0.0486 r
+  g34/ZN (OAI21_X1)                                0.0087    0.0128     0.0614 f
+  c4_w2 (net)                    1       1.4598              0.0000     0.0614 f
+  g40/ZN (OAI21_X1)                                0.0420    0.0528     0.1142 r
+  c4_w8 (net)                    1       6.8009              0.0000     0.1142 r
+  y[4] (out)                                       0.0420    0.0000     0.1142 r
+  data arrival time                                                     0.1142
+
+  max_delay                                                  0.1100     0.1100
+  output external delay                                      0.0000     0.1100
+  data required time                                                    0.1100
+  -------------------------------------------------------------------------------
+  data required time                                                    0.1100
+  data arrival time                                                    -0.1142
+  -------------------------------------------------------------------------------
+  slack (VIOLATED)                                                     -0.0042
+
+
+1

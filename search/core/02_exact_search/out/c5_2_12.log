@@ -1,0 +1,11 @@
+class DU<=2 L<=12: 9358693 candidate coordinates (balanced, linearity<=12, f(0)=0) on 39 levels, library up to 115.133 ps
+T=  97.953 cand<=T=   335706 new=  198190 reps=  1726 nodes=517426330897 bijections(L ok)=0 hits=0 EXHAUSTIVE [2275.9s]
+T=  99.186 cand<=T=   373206 new=   37500 reps=   337 nodes=132768745377 bijections(L ok)=0 hits=0 EXHAUSTIVE [2870.4s]
+T= 100.069 cand<=T=   836386 new=  463180 reps=  4041 nodes=9911545805493 bijections(L ok)=0 hits=0 EXHAUSTIVE [49106.3s]
+T= 101.187 cand<=T=   837886 new=    1500 reps=    14 nodes=30989210882 bijections(L ok)=0 hits=0 EXHAUSTIVE [49275.7s]
+T= 101.302 cand<=T=   845686 new=    7800 reps=    69 nodes=224697915726 bijections(L ok)=0 hits=0 EXHAUSTIVE [50401.4s]
+T= 102.185 cand<=T=   905296 new=   59610 reps=   529 nodes=1458234863228 bijections(L ok)=0 hits=0 EXHAUSTIVE [57478.6s]
+T= 103.303 cand<=T=   905356 new=      60 reps=     1 nodes=4074381585 bijections(L ok)=0 hits=0 EXHAUSTIVE [57539.2s]
+T= 104.301 cand<=T=   916576 new=   11220 reps=   103 nodes=330141716129 bijections(L ok)=0 hits=0 EXHAUSTIVE [59132.1s]
+T= 105.024 cand<=T=   958426 new=   41850 reps=   370 nodes=1290592622718 bijections(L ok)=0 hits=0 EXHAUSTIVE [65508.6s]
+T= 105.706 cand<=T=   958666 new=     240 reps=     2 nodes=8272373782 bijections(L ok)=0 hits=0 EXHAUSTIVE [65592.4s]

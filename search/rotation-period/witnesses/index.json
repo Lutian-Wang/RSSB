@@ -1,0 +1,574 @@
+[
+  {
+    "name": "r1_du",
+    "run": "r1-seeds.txt",
+    "r": 1,
+    "du": 48,
+    "linearity": 128,
+    "dmin": 4,
+    "delay_fs": 100069,
+    "generators": [
+      {
+        "word": "3cbf0307",
+        "pins": [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        "delay_fs": 100069
+      }
+    ]
+  },
+  {
+    "name": "r1_fast",
+    "run": "r1-seeds.txt",
+    "r": 1,
+    "du": 48,
+    "linearity": 128,
+    "dmin": 3,
+    "delay_fs": 87350,
+    "generators": [
+      {
+        "word": "5a55505f",
+        "pins": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "delay_fs": 87350
+      }
+    ]
+  },
+  {
+    "name": "r2_du",
+    "run": "r2-full.hits",
+    "r": 2,
+    "du": 44,
+    "linearity": 160,
+    "dmin": 3,
+    "delay_fs": 100069,
+    "generators": [
+      {
+        "word": "55a35593",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "47470f33",
+        "pins": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "delay_fs": 93188
+      }
+    ]
+  },
+  {
+    "name": "r2_linear",
+    "run": "r2-full.hits",
+    "r": 2,
+    "du": 46,
+    "linearity": 128,
+    "dmin": 4,
+    "delay_fs": 115133,
+    "generators": [
+      {
+        "word": "15e35553",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "delay_fs": 114021
+      },
+      {
+        "word": "47470f93",
+        "pins": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "delay_fs": 115133
+      }
+    ]
+  },
+  {
+    "name": "r4_du",
+    "run": "r4-balanced.hits",
+    "r": 4,
+    "du": 32,
+    "linearity": 128,
+    "dmin": 4,
+    "delay_fs": 111022,
+    "generators": [
+      {
+        "word": "0737ba31",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 105952
+      },
+      {
+        "word": "a6a6a2e3",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 111022
+      },
+      {
+        "word": "40ff4b0b",
+        "pins": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 105952
+      },
+      {
+        "word": "c45744d7",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 97953
+      }
+    ]
+  },
+  {
+    "name": "r4_fast",
+    "run": "r4-balanced.hits",
+    "r": 4,
+    "du": 32,
+    "linearity": 128,
+    "dmin": 3,
+    "delay_fs": 105024,
+    "generators": [
+      {
+        "word": "3120ff2d",
+        "pins": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "delay_fs": 105024
+      },
+      {
+        "word": "744703cf",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "75cd2299",
+        "pins": [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 105024
+      },
+      {
+        "word": "3311aa77",
+        "pins": [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        "delay_fs": 93188
+      }
+    ]
+  },
+  {
+    "name": "r4_linear",
+    "run": "r4-balanced.hits",
+    "r": 4,
+    "du": 42,
+    "linearity": 96,
+    "dmin": 4,
+    "delay_fs": 111905,
+    "generators": [
+      {
+        "word": "624593d7",
+        "pins": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "delay_fs": 111905
+      },
+      {
+        "word": "5e02aeab",
+        "pins": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "delay_fs": 111022
+      },
+      {
+        "word": "0cd2fcf0",
+        "pins": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        "delay_fs": 109789
+      },
+      {
+        "word": "3366556c",
+        "pins": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "delay_fs": 111905
+      }
+    ]
+  },
+  {
+    "name": "r8_du",
+    "run": "r8-refine2.hits",
+    "r": 8,
+    "du": 32,
+    "linearity": 128,
+    "dmin": 4,
+    "delay_fs": 109295,
+    "generators": [
+      {
+        "word": "1737ab30",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 109295
+      },
+      {
+        "word": "6e3e4436",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 109295
+      },
+      {
+        "word": "40ff4b0b",
+        "pins": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 105952
+      },
+      {
+        "word": "c457c475",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 109295
+      },
+      {
+        "word": "15f47714",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 109295
+      },
+      {
+        "word": "770551d3",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "35b83535",
+        "pins": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "delay_fs": 105952
+      },
+      {
+        "word": "f030373b",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 109295
+      }
+    ]
+  },
+  {
+    "name": "r8_fast",
+    "run": "r8-refine2.hits",
+    "r": 8,
+    "du": 32,
+    "linearity": 128,
+    "dmin": 3,
+    "delay_fs": 100069,
+    "generators": [
+      {
+        "word": "5eaef404",
+        "pins": [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        "delay_fs": 97420
+      },
+      {
+        "word": "70557d0d",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 95304
+      },
+      {
+        "word": "380178ff",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "554f51f0",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "78dd7888",
+        "pins": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "delay_fs": 97420
+      },
+      {
+        "word": "4062cff3",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 95304
+      },
+      {
+        "word": "0fd05557",
+        "pins": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 100069
+      },
+      {
+        "word": "030cbfcd",
+        "pins": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "delay_fs": 100069
+      }
+    ]
+  },
+  {
+    "name": "r8_linear",
+    "run": "r8-refine2.hits",
+    "r": 8,
+    "du": 38,
+    "linearity": 96,
+    "dmin": 4,
+    "delay_fs": 111905,
+    "generators": [
+      {
+        "word": "eecc9344",
+        "pins": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        "delay_fs": 111905
+      },
+      {
+        "word": "70ba62ab",
+        "pins": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "delay_fs": 111022
+      },
+      {
+        "word": "8c707cf8",
+        "pins": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        "delay_fs": 111022
+      },
+      {
+        "word": "5b575e04",
+        "pins": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "delay_fs": 111022
+      },
+      {
+        "word": "f8f5a20a",
+        "pins": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "delay_fs": 111905
+      },
+      {
+        "word": "0f5a5556",
+        "pins": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "delay_fs": 111514
+      },
+      {
+        "word": "57b7b0a0",
+        "pins": [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        "delay_fs": 111905
+      },
+      {
+        "word": "00eeae7c",
+        "pins": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "delay_fs": 111022
+      }
+    ]
+  }
+]

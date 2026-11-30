@@ -1,0 +1,4 @@
+anchors=19 shard=0/1 assigned=19 functions=423210 bound=94421 U=4 L=16
+done=16/19 prefixes=11895 completions=26647 hit=0
+done=19/19 prefixes=14953 completions=38520 hit=0
+END hit=0 completed_anchors=19 assigned=19

@@ -1,0 +1,52 @@
+[
+ {
+  "name": "rs153_fwd",
+  "file": "runs/o3g_152.652_s1204.res",
+  "T": 152.652
+ },
+ {
+  "name": "rs154_fwd",
+  "file": "runs/o3f_154.768_s402.res",
+  "T": 154.768
+ },
+ {
+  "name": "rs158_fwd",
+  "file": "runs/o3f_158.49_s302.res",
+  "T": 158.49
+ },
+ {
+  "name": "rs165_fwd",
+  "file": "runs/o3f_165_s203.res",
+  "T": 165.371
+ },
+ {
+  "name": "rs176_fwd",
+  "file": "runs/h180a.res",
+  "T": 175.773
+ },
+ {
+  "name": "rs176_invol",
+  "file": "runs/invfp2_o3_175.773_s1003.res",
+  "T": 175.773
+ },
+ {
+  "name": "rs181_invol",
+  "file": "runs/invfp_o3_180.538_s801.res",
+  "T": 180.538
+ },
+ {
+  "name": "rs193_fwd",
+  "file": "runs/sw_T195_OAI21-OAI21-OAI21_s1.res",
+  "T": 193.257
+ },
+ {
+  "name": "rs208_ref",
+  "file": "runs/co208_allsub.res",
+  "T": 208.424
+ },
+ {
+  "name": "rs150_weak",
+  "file": "runs/rel2_150_o2n2o_s1302.res",
+  "T": 150.003
+ }
+]

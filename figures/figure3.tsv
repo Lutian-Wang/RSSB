@@ -1,0 +1,11 @@
+design	model_ps	DU	L	dmin	series	netlist
+depth3-reference	82.585	64	128	2	published	comparisons/witnesses/ras-8-d3-net.json
+four-input-enumeration	87.350	48	128	3	enumeration	tables/witnesses/four-input-n8.json
+rs150_weak	150.003	12	76	6	joint search	search/core/03_joint_search/results/rs150_weak/rs150_weak.v
+rs153_fwd	152.652	8	64	6	joint search	search/core/03_joint_search/results/rs153_fwd/rs153_fwd.v
+r2_152652_844301	152.652	8	64	7	joint search	search/extra-search/witnesses/r2_152652_844301.v
+rs176_fwd	175.773	8	56	6	joint search	search/core/03_joint_search/results/rs176_fwd/rs176_fwd.v
+rs176_invol	175.773	8	60	6	involutive	search/core/03_joint_search/results/rs176_invol/rs176_invol.v
+rs181_invol	180.538	6	56	7	involutive	search/core/03_joint_search/results/rs181_invol/rs181_invol.v
+inversion_926	180.538	4	32	7	inversion class	search/core/05_hardware/hw/verilog/sbox8_rs_du4_nl112_180p538.v
+id92_6366_rot1	180.538	4	32	7	involutive	search/extra-search/witnesses/id92_6366_rot1.v

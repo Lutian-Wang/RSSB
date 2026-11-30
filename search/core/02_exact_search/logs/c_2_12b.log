@@ -1,0 +1,7 @@
+class DU<=2 L<=12: 9358693 candidate coordinates (balanced, linearity<=12, f(0)=0) on 39 levels, library up to 115.133 ps
+T=  97.953 cand<=T=   335706 new=  198190 reps=  1726 nodes=1020853715 bijections(L ok)=0 hits=0 partial [19.7s]
+T=  99.186 cand<=T=   373206 new=   37500 reps=   337 nodes=1343363779 bijections(L ok)=0 hits=0 partial [53.7s]
+T= 100.069 cand<=T=   836386 new=  463180 reps=  4041 nodes=3415986920 bijections(L ok)=0 hits=0 partial [139.4s]
+T= 101.187 cand<=T=   837886 new=    1500 reps=    14 nodes=5148591823 bijections(L ok)=0 hits=0 partial [290.9s]
+T= 101.302 cand<=T=   845686 new=    7800 reps=    69 nodes=4044924808 bijections(L ok)=0 hits=0 partial [392.9s]
+T= 102.185 cand<=T=   905296 new=   59610 reps=   529 nodes=6958903286 bijections(L ok)=0 hits=0 partial [557.9s]

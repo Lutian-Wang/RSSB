@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : lut_id92_6366_rot1
+Version: L-2016.03-SP1
+Date   : Mon Nov 23 20:27:20 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           16
+Number of nets:                           740
+Number of cells:                          733
+Number of combinational cells:            733
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        101
+Number of references:                      15
+
+Combinational area:                856.520012
+Buf/Inv area:                      115.178001
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   856.520012
+Total area:                 undefined
+1

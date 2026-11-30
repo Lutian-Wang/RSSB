@@ -1,0 +1,4 @@
+anchors=31 shard=0/1 assigned=31 functions=143386 bound=95349 U=4 L=12
+done=16/31 prefixes=4473 completions=568 hit=0
+done=31/31 prefixes=6698 completions=785 hit=0
+END hit=0 completed_anchors=31 assigned=31

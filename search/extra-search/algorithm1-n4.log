@@ -1,0 +1,4 @@
+n=4 U=4 L=8 optimum=82585 fs
+n=4 U=6 L=8 optimum=82585 fs
+n=4 U=8 L=16 optimum=65302 fs
+COMPLETE normalized_functions=594 bijective_sets=1824935 tested_in_budget_ordered_polarities=87264336 involutive=5880

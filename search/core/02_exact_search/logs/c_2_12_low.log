@@ -1,0 +1,13 @@
+class DU<=2 L<=12: 9358693 candidate coordinates (balanced, linearity<=12, f(0)=0) on 39 levels, library up to 115.133 ps
+T=  79.254 cand<=T=       30 new=      30 reps=     1 nodes=0 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  87.247 cand<=T=      330 new=     300 reps=     3 nodes=9 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  87.350 cand<=T=      510 new=     180 reps=     2 nodes=99 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  88.423 cand<=T=     1380 new=     870 reps=    10 nodes=10286 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  89.466 cand<=T=     2610 new=    1230 reps=    15 nodes=68940 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  90.539 cand<=T=     2880 new=     270 reps=     5 nodes=17507 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  93.188 cand<=T=    77430 new=   74550 reps=   656 nodes=6596750893 bijections(L ok)=0 hits=0 EXHAUSTIVE [54.1s]
+T=  94.421 cand<=T=    77550 new=     120 reps=     1 nodes=11681361 bijections(L ok)=0 hits=0 EXHAUSTIVE [54.2s]
+T=  95.304 cand<=T=   134446 new=   56896 reps=   512 nodes=21778976962 bijections(L ok)=0 hits=0 EXHAUSTIVE [242.3s]
+T=  95.349 cand<=T=   134566 new=     120 reps=     1 nodes=33911730 bijections(L ok)=0 hits=0 EXHAUSTIVE [243.0s]
+T=  97.420 cand<=T=   137516 new=    2950 reps=    30 nodes=1711959869 bijections(L ok)=0 hits=0 EXHAUSTIVE [258.2s]
+NO S-box of class DU<=2 L<=12 with latency <= 97.500 ps (exhaustive)

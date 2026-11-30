@@ -1,0 +1,55 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : r2_152652_844301
+Version: L-2016.03-SP1
+Date   : Mon Nov 23 20:26:15 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[4] (input port clocked by vclk)
+  Endpoint: y[4] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 f
+  x[4] (in)                                        0.0071    0.0070     0.0070 f
+  x[4] (net)                     1       5.7001              0.0000     0.0070 f
+  U31/ZN (INV_X4)                                  0.0176    0.0240     0.0310 r
+  n29 (net)                      5      26.2711              0.0000     0.0310 r
+  U34/ZN (INV_X8)                                  0.0088    0.0163     0.0473 f
+  n32 (net)                     26      40.2112              0.0000     0.0473 f
+  uw329/ZN (OAI21_X1)                              0.0184    0.0314     0.0787 r
+  w329 (net)                     1       1.7002              0.0000     0.0787 r
+  uw330/ZN (INV_X1)                                0.0059    0.0085     0.0872 f
+  w330 (net)                     1       1.4598              0.0000     0.0872 f
+  uw335/ZN (OAI21_X1)                              0.0252    0.0332     0.1204 r
+  w335 (net)                     1       3.1807              0.0000     0.1204 r
+  uw336/ZN (OAI21_X2)                              0.0119    0.0221     0.1424 f
+  w336 (net)                     1       3.3078              0.0000     0.1424 f
+  uw359/ZN (OAI21_X2)                              0.0263    0.0415     0.1839 r
+  w359 (net)                     1       6.8009              0.0000     0.1839 r
+  y[4] (out)                                       0.0263    0.0000     0.1839 r
+  data arrival time                                                     0.1839
+
+  max_delay                                                  0.1840     0.1840
+  output external delay                                      0.0000     0.1840
+  data required time                                                    0.1840
+  -------------------------------------------------------------------------------
+  data required time                                                    0.1840
+  data arrival time                                                    -0.1839
+  -------------------------------------------------------------------------------
+  slack (MET)                                                           0.0001
+
+
+1

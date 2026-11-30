@@ -1,0 +1,63 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : lut_r2_152652_844301
+Version: L-2016.03-SP1
+Date   : Mon Nov 23 20:26:34 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[6] (input port clocked by vclk)
+  Endpoint: y[5] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 r
+  x[6] (in)                                        0.0098    0.0083     0.0083 r
+  x[6] (net)                     1       3.2509              0.0000     0.0083 r
+  U21/ZN (INV_X2)                                  0.0067    0.0117     0.0200 f
+  n16 (net)                      2       8.6434              0.0000     0.0200 f
+  U25/ZN (INV_X4)                                  0.0092    0.0146     0.0346 r
+  n20 (net)                      4      11.1727              0.0000     0.0346 r
+  U14/ZN (INV_X4)                                  0.0058    0.0105     0.0451 f
+  n13 (net)                      8      14.0383              0.0000     0.0451 f
+  U66/ZN (NAND4_X1)                                0.0180    0.0239     0.0691 r
+  n65 (net)                      1       3.2509              0.0000     0.0691 r
+  U173/ZN (INV_X2)                                 0.0084    0.0145     0.0835 f
+  n174 (net)                     2       8.6434              0.0000     0.0835 f
+  U177/ZN (INV_X2)                                 0.0196    0.0267     0.1102 r
+  n178 (net)                     8      14.9063              0.0000     0.1102 r
+  U348/ZN (NOR2_X1)                                0.0144    0.0251     0.1354 f
+  n347 (net)                     6      10.1593              0.0000     0.1354 f
+  U1050/ZN (NOR4_X2)                               0.0339    0.0562     0.1916 r
+  n1049 (net)                    1       1.5952              0.0000     0.1916 r
+  U1094/ZN (NAND4_X1)                              0.0239    0.0421     0.2337 f
+  n1093 (net)                    1       3.4968              0.0000     0.2337 f
+  U1104/ZN (NOR4_X2)                               0.0340    0.0738     0.3075 r
+  n1103 (net)                    1       1.5990              0.0000     0.3075 r
+  U1108/ZN (NAND2_X1)                              0.0194    0.0323     0.3398 f
+  n1107 (net)                    1       6.8009              0.0000     0.3398 f
+  y[5] (out)                                       0.0194    0.0000     0.3398 f
+  data arrival time                                                     0.3398
+
+  max_delay                                                  0.3340     0.3340
+  output external delay                                      0.0000     0.3340
+  data required time                                                    0.3340
+  -------------------------------------------------------------------------------
+  data required time                                                    0.3340
+  data arrival time                                                    -0.3398
+  -------------------------------------------------------------------------------
+  slack (VIOLATED)                                                     -0.0058
+
+
+1

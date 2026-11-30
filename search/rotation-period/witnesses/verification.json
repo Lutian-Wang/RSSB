@@ -1,0 +1,956 @@
+[
+  {
+    "name": "r1_du",
+    "du": 48,
+    "linearity": 128,
+    "dmin": 4,
+    "r": 1,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      17,
+      136
+    ],
+    "attaining_walsh": [
+      138,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "3038ee940385b756579d81b4de576adc99f2e80a72d2374ba81db2edec30deda",
+    "delay_fs": 100069,
+    "coordinate_fs": [
+      100069,
+      100069,
+      100069,
+      100069,
+      100069,
+      100069,
+      100069,
+      100069
+    ],
+    "gates": {
+      "OAI21": 32,
+      "NAND3": 24,
+      "INV": 8,
+      "NAND2": 8
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r1_fast",
+    "du": 48,
+    "linearity": 128,
+    "dmin": 3,
+    "r": 1,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        3,
+        4,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        6,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      1,
+      1
+    ],
+    "attaining_walsh": [
+      1,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "c22ee104c4e560146e2672e2a6c4585466d5b2439b4357682a2b6d534d59cb1d",
+    "delay_fs": 87350,
+    "coordinate_fs": [
+      87350,
+      87350,
+      87350,
+      87350,
+      87350,
+      87350,
+      87350,
+      87350
+    ],
+    "gates": {
+      "INV": 32,
+      "OAI21": 32
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r2_du",
+    "du": 44,
+    "linearity": 160,
+    "dmin": 3,
+    "r": 2,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6
+      ]
+    ],
+    "attaining_ddt": [
+      1,
+      1
+    ],
+    "attaining_walsh": [
+      9,
+      1,
+      160
+    ],
+    "minimum_degree_output_mask": 2,
+    "truth_sha256": "025a540e0d3dc8d8ea5cd5510db5e2bd71f9173d0254abb77c5c21224df11cde",
+    "delay_fs": 100069,
+    "coordinate_fs": [
+      100069,
+      93188,
+      100069,
+      93188,
+      100069,
+      93188,
+      100069,
+      93188
+    ],
+    "gates": {
+      "OAI22": 4,
+      "NAND2": 8,
+      "OAI21": 24,
+      "INV": 16,
+      "NAND3": 8
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r2_linear",
+    "du": 46,
+    "linearity": 128,
+    "dmin": 4,
+    "r": 2,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6
+      ]
+    ],
+    "attaining_ddt": [
+      3,
+      129
+    ],
+    "attaining_walsh": [
+      1,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "1796c764192e20e1d2740c6ae8f2178b1ee0496dbaf07f8c9bc5a2bf213b7aad",
+    "delay_fs": 115133,
+    "coordinate_fs": [
+      114021,
+      115133,
+      114021,
+      115133,
+      114021,
+      115133,
+      114021,
+      115133
+    ],
+    "gates": {
+      "INV": 16,
+      "NAND4": 12,
+      "OAI21": 16,
+      "NAND2": 20,
+      "NAND3": 12,
+      "OAI22": 8
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r4_du",
+    "du": 32,
+    "linearity": 128,
+    "dmin": 4,
+    "r": 4,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      2,
+      64
+    ],
+    "attaining_walsh": [
+      16,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "0139166a0f288d9ea30f4513ee152c4a70633333644a3f01140245a29488a09f",
+    "delay_fs": 111022,
+    "coordinate_fs": [
+      105952,
+      111022,
+      105952,
+      97953,
+      105952,
+      111022,
+      105952,
+      97953
+    ],
+    "gates": {
+      "OAI22": 2,
+      "INV": 16,
+      "OAI21": 30,
+      "NAND3": 2,
+      "NOR2": 6,
+      "NAND4": 8,
+      "NAND2": 2
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r4_fast",
+    "du": 32,
+    "linearity": 128,
+    "dmin": 3,
+    "r": 4,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "attaining_ddt": [
+      1,
+      4
+    ],
+    "attaining_walsh": [
+      32,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 2,
+    "truth_sha256": "b45433d6a9547c822b0727fdd35aebc944883d526a84cbf064174d62a49f4aa3",
+    "delay_fs": 105024,
+    "coordinate_fs": [
+      105024,
+      100069,
+      105024,
+      93188,
+      105024,
+      100069,
+      105024,
+      93188
+    ],
+    "gates": {
+      "INV": 22,
+      "NAND3": 16,
+      "OAI21": 18,
+      "NAND2": 12,
+      "NAND4": 4,
+      "OAI22": 4
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r4_linear",
+    "du": 42,
+    "linearity": 96,
+    "dmin": 4,
+    "r": 4,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      18,
+      2
+    ],
+    "attaining_walsh": [
+      12,
+      1,
+      -96
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "2018d9b70521e8920268d078fe068d7288ed36aba2c670ab5f7034c5106e3d0c",
+    "delay_fs": 111905,
+    "coordinate_fs": [
+      111905,
+      111022,
+      109789,
+      111905,
+      111905,
+      111022,
+      109789,
+      111905
+    ],
+    "gates": {
+      "INV": 24,
+      "NAND4": 20,
+      "OAI21": 18,
+      "NAND3": 14,
+      "NAND2": 2,
+      "OAI22": 2
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r8_du",
+    "du": 32,
+    "linearity": 128,
+    "dmin": 4,
+    "r": 8,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      2,
+      8
+    ],
+    "attaining_walsh": [
+      16,
+      1,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "727a7806ed07982fb0574cef549d8804948bc717db8acb809a7fcc410b702f94",
+    "delay_fs": 109295,
+    "coordinate_fs": [
+      109295,
+      109295,
+      105952,
+      109295,
+      109295,
+      100069,
+      105952,
+      109295
+    ],
+    "gates": {
+      "OAI21": 29,
+      "NAND2": 6,
+      "INV": 14,
+      "OAI22": 6,
+      "NAND3": 6,
+      "NOR2": 4,
+      "NAND4": 2
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r8_fast",
+    "du": 32,
+    "linearity": 128,
+    "dmin": 3,
+    "r": 8,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "attaining_ddt": [
+      2,
+      160
+    ],
+    "attaining_walsh": [
+      1,
+      2,
+      -128
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "a4e28f6a75e7cbb6abc33d703d7dfeec264f40d6d99dc0505ffe244ac03ce076",
+    "delay_fs": 100069,
+    "coordinate_fs": [
+      97420,
+      95304,
+      100069,
+      100069,
+      97420,
+      95304,
+      100069,
+      100069
+    ],
+    "gates": {
+      "INV": 16,
+      "NAND3": 17,
+      "NAND2": 17,
+      "OAI21": 20,
+      "NAND4": 1
+    },
+    "hdl_cases_passed": 256
+  },
+  {
+    "name": "r8_linear",
+    "du": 38,
+    "linearity": 96,
+    "dmin": 4,
+    "r": 8,
+    "involutive": false,
+    "essential_inputs": [
+      [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7
+      ]
+    ],
+    "attaining_ddt": [
+      64,
+      22
+    ],
+    "attaining_walsh": [
+      4,
+      1,
+      96
+    ],
+    "minimum_degree_output_mask": 1,
+    "truth_sha256": "d76c3a2a599a24d458b32ea5794bd15f8c2c7b73bda9ae00d2da25c5b316e828",
+    "delay_fs": 111905,
+    "coordinate_fs": [
+      111905,
+      111022,
+      111022,
+      111022,
+      111905,
+      111514,
+      111905,
+      111022
+    ],
+    "gates": {
+      "NAND3": 15,
+      "NAND4": 16,
+      "OAI21": 19,
+      "NAND2": 7,
+      "INV": 20,
+      "NOR2": 1
+    },
+    "hdl_cases_passed": 256
+  }
+]

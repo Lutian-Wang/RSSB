@@ -1,0 +1,4 @@
+Power representatives 3, 5, 7, 11 have linearity 8. Every nonzero component of x^15 has absolute Walsh multiplicities 6, 15, 10, 1 at 0, 4, 8, 12.
+Positive control: four coordinates of x^15 pass the identical extension test.
+At 110.470 ps: 45540 normalized coordinates, 390 input-permutation minima.
+Exhaustive coordinate extension: no quadruple has the prescribed spectrum for every nonzero component.

@@ -1,0 +1,35 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.85\textwidth, height=6.4cm,
+  xlabel={Latency under M1--M5 [ps]}, ylabel={Linearity $\Lin$},
+  xmin=70, xmax=195, ymin=16, ymax=144, y dir=reverse,
+  grid=major, grid style={gray!20},
+  legend columns=2, legend cell align=left,
+  legend style={at={(0.5,-0.2)},anchor=north,font=\footnotesize,draw=none,/tikz/every even column/.append style={column sep=1em}},
+  tick label style={font=\footnotesize}, label style={font=\footnotesize}]
+\addplot[only marks,mark=triangle*,mark size=2.8pt,color=orange!80!black] coordinates {(82.585,128)};
+\addlegendentry{Rasoolzadeh~\cite{Ras22}}
+\addplot[only marks,mark=*,mark size=2pt,color=blue!70!black]
+  coordinates {(87.350,128) (150.003,76) (152.652,64) (175.773,56)};
+\addlegendentry{Non-involutive, joint search or enumeration}
+\addplot[only marks,mark=square*,mark size=3.2pt,color=green!45!black] coordinates {(180.538,32)};
+\addlegendentry{Non-involutive, inversion class}
+\addplot[only marks,mark=diamond*,mark size=2.4pt,color=red!70!black] coordinates {(175.773,60) (180.538,56) (180.538,32)};
+\addlegendentry{Involutive RSSBs}
+\begin{scope}[font=\scriptsize]
+\node[anchor=north] at (axis cs:82.585,131) {$64$};
+\node[anchor=west]  at (axis cs:89,128) {$48$};
+\node[anchor=north] at (axis cs:150.003,79) {$12$};
+\node[anchor=south] at (axis cs:152.652,61.4) {$8$};
+\node[anchor=south] at (axis cs:175.773,53.4) {$8$};
+\node[anchor=north] at (axis cs:175.773,62.8) {$8$};
+\node[anchor=north] at (axis cs:181.6,58.8) {$6$};
+\node[anchor=south] at (axis cs:180.538,29.0) {$4$};
+\end{scope}
+\end{axis}
+\end{tikzpicture}
+\caption{Model latency and linearity of our 8-bit rotation-symmetric S-boxes alongside the depth-3 reference. Point labels give differential uniformity. Smaller linearity appears higher on the vertical axis.}
+\label{fig:pareto}
+\end{figure}

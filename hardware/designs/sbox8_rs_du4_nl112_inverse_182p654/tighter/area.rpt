@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox8_rs_du4_nl112_inverse_182p654
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 10:53:54 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           16
+Number of nets:                          1127
+Number of cells:                         1119
+Number of combinational cells:           1119
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        423
+Number of references:                      12
+
+Combinational area:                974.624005
+Buf/Inv area:                      235.676002
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   974.624005
+Total area:                 undefined
+1

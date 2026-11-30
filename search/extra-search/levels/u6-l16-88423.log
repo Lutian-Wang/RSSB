@@ -1,0 +1,17 @@
+anchors=227 shard=0/1 assigned=227 functions=86075 bound=88423 U=6 L=16
+done=16/227 prefixes=6175 completions=2147 hit=0
+done=32/227 prefixes=11217 completions=3442 hit=0
+done=48/227 prefixes=15160 completions=4826 hit=0
+done=64/227 prefixes=21103 completions=6523 hit=0
+done=80/227 prefixes=25555 completions=9986 hit=0
+done=96/227 prefixes=29277 completions=13498 hit=0
+done=112/227 prefixes=34142 completions=15159 hit=0
+done=128/227 prefixes=38728 completions=18241 hit=0
+done=144/227 prefixes=42398 completions=18770 hit=0
+done=160/227 prefixes=46258 completions=20667 hit=0
+done=176/227 prefixes=51458 completions=24885 hit=0
+done=192/227 prefixes=56119 completions=28992 hit=0
+done=208/227 prefixes=61044 completions=30838 hit=0
+done=224/227 prefixes=65813 completions=38594 hit=0
+done=227/227 prefixes=66562 completions=39318 hit=0
+END hit=0 completed_anchors=227 assigned=227

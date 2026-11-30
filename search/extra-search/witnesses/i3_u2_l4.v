@@ -1,0 +1,23 @@
+module i3_u2_l4(input [2:0] x, output [2:0] y);
+  wire w0;
+  INV_X1 uw0 (.A(x[1]), .ZN(w0));
+  wire w1;
+  NAND2_X1 uw1 (.A1(x[2]), .A2(x[0]), .ZN(w1));
+  wire w2;
+  OAI21_X1 uw2 (.B1(w0), .B2(x[2]), .A(w1), .ZN(w2));
+  assign y[0] = w2;
+  wire w3;
+  NOR2_X1 uw3 (.A1(x[2]), .A2(x[0]), .ZN(w3));
+  wire w4;
+  NAND2_X1 uw4 (.A1(x[2]), .A2(x[0]), .ZN(w4));
+  wire w5;
+  OAI21_X1 uw5 (.B1(w3), .B2(x[1]), .A(w4), .ZN(w5));
+  assign y[1] = w5;
+  wire w6;
+  INV_X1 uw6 (.A(x[2]), .ZN(w6));
+  wire w7;
+  NAND2_X1 uw7 (.A1(x[1]), .A2(x[0]), .ZN(w7));
+  wire w8;
+  OAI21_X1 uw8 (.B1(w6), .B2(x[0]), .A(w7), .ZN(w8));
+  assign y[2] = w8;
+endmodule

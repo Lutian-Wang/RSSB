@@ -1,0 +1,1 @@
+bound 152652 target 8 64 7 inv 0 seed 844301 hit 1 best 8 64 7 feasible 82 coupled 0 orbit_proposals 0 scored_r2 43 steps_budget 4500000

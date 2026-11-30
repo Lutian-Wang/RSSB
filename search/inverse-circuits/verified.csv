@@ -1,0 +1,5 @@
+case,DU,L,dmin_forward,dmin_inverse,forward_ps,inverse_ps,inverse_cells,critical_path,forward_matches,inverse_matches,inverse_after_forward,forward_after_inverse
+rs150_weak,12,76,6,5,150.003,180.538,832,OAI21-INV-OAI21-NAND2-OAI21-OAI21,256,256,256,256
+rs153_fwd,8,64,6,6,152.652,180.538,800,INV-OAI21-OAI21-NAND2-OAI21-OAI21,256,256,256,256
+rs158_fwd,8,64,7,7,158.490,180.538,832,INV-OAI21-OAI21-NAND2-OAI21-OAI21,256,256,256,256
+rs176_fwd,8,56,6,6,175.773,180.538,960,NAND2-INV-OAI21-OAI21-OAI21-OAI21,256,256,256,256

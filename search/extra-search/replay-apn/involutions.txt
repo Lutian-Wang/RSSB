@@ -1,0 +1,2 @@
+complete affine maps 319979520 with (inv o D)^2=id: 31, all D(x)=c*x
+bases 83328 Frobenius orbit minima 16668 translated conjugates 533376 oriented coordinate orbits 267126

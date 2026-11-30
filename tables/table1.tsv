@@ -1,0 +1,30 @@
+row	n	triple	involutive	model_ps	star	source	netlist	truth
+1	6	4,16,2	No	118.141	False	Ras22	comparisons/witnesses/ras-6-d4-net.json	tables/truth/table1-01.hex
+2	6	4,16,2	No	297.909	False	Bilgin20	comparisons/witnesses/figure4-6-bridge-net.json	tables/truth/table1-02.hex
+3	6	4,16,2	No	427.314	False	Bilgin20	comparisons/witnesses/bdd-6-q2258-net.json	tables/truth/table1-03.hex
+4	6	16,32,2	No	82.585	False	Ras22	comparisons/witnesses/ras-6-d3-net.json	tables/truth/table1-04.hex
+5	6	4,16,3	No	105.952	True	This Work	comparisons/witnesses/our-105952-net.json	tables/truth/table1-05.hex
+6	6	12,32,3	No	87.350	True	This Work	tables/witnesses/four-input-n6.json	tables/truth/table1-06.hex
+7	7	2,16,2	No	551.304	False	Bilgin20	comparisons/witnesses/bdd-7-x3-net.json	tables/truth/table1-07.hex
+8	7	8,32,2	No	118.141	False	Ras22	comparisons/witnesses/ras-7-d4-net.json	tables/truth/table1-08.hex
+9	7	32,64,2	No	82.585	False	Ras22	comparisons/witnesses/ras-7-d3-net.json	tables/truth/table1-09.hex
+10	7	2,16,2	No	213.825	False	This Work	comparisons/witnesses/gold7-net.json	tables/truth/table1-10.hex
+11	7	8,32,2	No	109.789	True	This Work	comparisons/witnesses/our-109789-net.json	tables/truth/table1-11.hex
+12	7	32,64,2	No	82.585	True	This Work	comparisons/witnesses/our-small-7-net.json	tables/truth/table1-12.hex
+13	8	4,32,7	No	580.675	False	JCF26	comparisons/witnesses/jia-net.json	tables/truth/table1-13.hex
+14	8	8,64,3	Yes	489.304	False	Bilgin20	comparisons/witnesses/figure4-8-feistel-net.json	tables/truth/table1-14.hex
+15	8	10,64,2	No	347.409	False	Bilgin20	comparisons/witnesses/misty-5-3-5-net.json	tables/truth/table1-15.hex
+16	8	16,64,3	No	347.597	False	Bilgin20	comparisons/witnesses/figure4-8-bridge-net.json	tables/truth/table1-16.hex
+17	8	24,64,2	No	279.097	False	Bilgin20	comparisons/witnesses/figure4-8-misty-balanced-net.json	tables/truth/table1-17.hex
+18	8	64,128,2	No	82.585	False	Ras22	comparisons/witnesses/ras-8-d3-net.json	tables/truth/table1-18.hex
+19	8	48,128,3	No	87.350	True	This Work	tables/witnesses/four-input-n8.json	tables/truth/table1-19.hex
+20	8	32,128,3	No	100.069	False	This Work	search/rotation-period/witnesses/r8_fast.v	tables/truth/table1-20.hex
+21	8	38,96,4	No	111.905	False	This Work	search/rotation-period/witnesses/r8_linear.v	tables/truth/table1-21.hex
+22	8	12,76,6	No	150.003	False	This Work	search/core/03_joint_search/results/rs150_weak/rs150_weak.v	tables/truth/table1-22.hex
+23	8	8,64,6	No	152.652	False	This Work	search/core/03_joint_search/results/rs153_fwd/rs153_fwd.v	tables/truth/table1-23.hex
+24	8	8,64,7	No	152.652	False	This Work	search/extra-search/witnesses/r2_152652_844301.v	tables/truth/table1-24.hex
+25	8	8,56,6	No	175.773	False	This Work	search/core/03_joint_search/results/rs176_fwd/rs176_fwd.v	tables/truth/table1-25.hex
+26	8	8,60,6	Yes	175.773	False	This Work	search/core/03_joint_search/results/rs176_invol/rs176_invol.v	tables/truth/table1-26.hex
+27	8	6,56,7	Yes	180.538	False	This Work	search/core/03_joint_search/results/rs181_invol/rs181_invol.v	tables/truth/table1-27.hex
+28	8	4,32,7	No	180.538	False	This Work	search/core/05_hardware/hw/verilog/sbox8_rs_du4_nl112_180p538.v	tables/truth/table1-28.hex
+29	8	4,32,7	Yes	180.538	False	This Work	search/extra-search/witnesses/id92_6366_rot1.v	tables/truth/table1-29.hex

@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : me19
+Version: L-2016.03-SP1
+Date   : Sat Nov 21 15:56:23 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /home/wlt/Synopsys/project_autoflow/lib/tsmc65/TSMCHOME/digital/Front_End/timing_power_noise/CCS/Nangate45nm/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           16
+Number of nets:                           169
+Number of cells:                          161
+Number of combinational cells:            160
+Number of sequential cells:                 1
+Number of macros/black boxes:               0
+Number of buf/inv:                         30
+Number of references:                      14
+
+Combinational area:                234.346000
+Buf/Inv area:                       22.876000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   234.346000
+Total area:                 undefined
+1

@@ -1,0 +1,62 @@
+{
+  "rs150_weak": {
+    "seed": 7,
+    "budget_fs": 180538,
+    "inverse_fs": 180538,
+    "inverse_cells": 832,
+    "critical_path": [
+      "OAI21",
+      "INV",
+      "OAI21",
+      "NAND2",
+      "OAI21",
+      "OAI21"
+    ],
+    "fit_shape": "shape_7level.txt"
+  },
+  "rs153_fwd": {
+    "seed": 7,
+    "budget_fs": 180538,
+    "inverse_fs": 180538,
+    "inverse_cells": 800,
+    "critical_path": [
+      "INV",
+      "OAI21",
+      "OAI21",
+      "NAND2",
+      "OAI21",
+      "OAI21"
+    ],
+    "fit_shape": "shape_7level.txt"
+  },
+  "rs158_fwd": {
+    "seed": 103,
+    "budget_fs": 180538,
+    "inverse_fs": 180538,
+    "inverse_cells": 832,
+    "critical_path": [
+      "INV",
+      "OAI21",
+      "OAI21",
+      "NAND2",
+      "OAI21",
+      "OAI21"
+    ],
+    "fit_shape": "shape_7level.txt"
+  },
+  "rs176_fwd": {
+    "seed": 125,
+    "budget_fs": 180538,
+    "inverse_fs": 180538,
+    "inverse_cells": 960,
+    "critical_path": [
+      "NAND2",
+      "INV",
+      "OAI21",
+      "OAI21",
+      "OAI21",
+      "OAI21"
+    ],
+    "fit_shape": "shape_o3.txt"
+  }
+}

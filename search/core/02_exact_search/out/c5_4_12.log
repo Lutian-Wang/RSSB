@@ -1,0 +1,10 @@
+class DU<=4 L<=12: 9358693 candidate coordinates (balanced, linearity<=12, f(0)=0) on 39 levels, library up to 115.133 ps
+T=  79.254 cand<=T=       30 new=      30 reps=     1 nodes=0 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  87.247 cand<=T=      330 new=     300 reps=     3 nodes=1255 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  87.350 cand<=T=      510 new=     180 reps=     2 nodes=3980 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  88.423 cand<=T=     1380 new=     870 reps=    10 nodes=196440 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  89.466 cand<=T=     2610 new=    1230 reps=    15 nodes=1125577 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.0s]
+T=  90.539 cand<=T=     2880 new=     270 reps=     5 nodes=310746 bijections(L ok)=0 hits=0 EXHAUSTIVE [0.1s]
+T=  93.188 cand<=T=    77430 new=   74550 reps=   656 nodes=18963273 bijections(L ok)=154 hits=1 partial [1.3s]
+HIT class DU<=4 L<=12 minimum latency 93.188 ps: DU=4 L=12 deg=3  S = 0 17 9 5 6 7 13 15 10 19 27 11 14 31 25 26 1 21 3 23 4 29 2 30 18 22 8 12 20 28 16 24
+  coordinates (truth tables, f(0)=0 form): 002f6eee 03ccbfb0 3aba30f8 aca0fdc4 f3aae602

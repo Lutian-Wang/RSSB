@@ -1,0 +1,3 @@
+4-input pool: tested 123320 uniform 7088 partitions 3534
+whole pool: tested 1523320 uniform 8828 partition classes 5200 affine representatives 5394
+compatible partitions 110696 of 13517400 pairs; scored 276177; lowest recorded DU 48

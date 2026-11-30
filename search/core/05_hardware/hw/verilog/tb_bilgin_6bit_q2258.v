@@ -1,0 +1,78 @@
+`timescale 1ns/1ps
+module tb_bilgin_6bit_q2258;
+  reg [5:0] x; wire [5:0] y; integer i, err;
+  reg [5:0] exp [0:63];
+  bilgin_6bit_q2258 dut(.x(x), .y(y));
+  initial begin
+    exp[0] = 6'd0;
+    exp[1] = 6'd20;
+    exp[2] = 6'd36;
+    exp[3] = 6'd26;
+    exp[4] = 6'd4;
+    exp[5] = 6'd47;
+    exp[6] = 6'd59;
+    exp[7] = 6'd58;
+    exp[8] = 6'd8;
+    exp[9] = 6'd49;
+    exp[10] = 6'd37;
+    exp[11] = 6'd54;
+    exp[12] = 6'd1;
+    exp[13] = 6'd7;
+    exp[14] = 6'd55;
+    exp[15] = 6'd27;
+    exp[16] = 6'd16;
+    exp[17] = 6'd25;
+    exp[18] = 6'd42;
+    exp[19] = 6'd9;
+    exp[20] = 6'd2;
+    exp[21] = 6'd52;
+    exp[22] = 6'd35;
+    exp[23] = 6'd63;
+    exp[24] = 6'd56;
+    exp[25] = 6'd28;
+    exp[26] = 6'd11;
+    exp[27] = 6'd5;
+    exp[28] = 6'd39;
+    exp[29] = 6'd60;
+    exp[30] = 6'd15;
+    exp[31] = 6'd62;
+    exp[32] = 6'd32;
+    exp[33] = 6'd38;
+    exp[34] = 6'd34;
+    exp[35] = 6'd14;
+    exp[36] = 6'd12;
+    exp[37] = 6'd53;
+    exp[38] = 6'd21;
+    exp[39] = 6'd6;
+    exp[40] = 6'd24;
+    exp[41] = 6'd51;
+    exp[42] = 6'd19;
+    exp[43] = 6'd18;
+    exp[44] = 6'd57;
+    exp[45] = 6'd45;
+    exp[46] = 6'd41;
+    exp[47] = 6'd23;
+    exp[48] = 6'd48;
+    exp[49] = 6'd43;
+    exp[50] = 6'd44;
+    exp[51] = 6'd29;
+    exp[52] = 6'd10;
+    exp[53] = 6'd46;
+    exp[54] = 6'd13;
+    exp[55] = 6'd3;
+    exp[56] = 6'd40;
+    exp[57] = 6'd30;
+    exp[58] = 6'd61;
+    exp[59] = 6'd33;
+    exp[60] = 6'd31;
+    exp[61] = 6'd22;
+    exp[62] = 6'd17;
+    exp[63] = 6'd50;
+    err = 0;
+    for (i = 0; i < 64; i = i + 1) begin x = i; #1;
+      if (y !== exp[i]) begin err = err + 1; $display("MISMATCH x=%0d y=%0d exp=%0d", i, y, exp[i]); end
+    end
+    if (err == 0) $display("PASS bilgin_6bit_q2258"); else $display("FAIL bilgin_6bit_q2258: %0d errors", err);
+    $finish;
+  end
+endmodule
