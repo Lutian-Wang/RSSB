@@ -3,7 +3,7 @@ ras-6-d4	4,16,2	118.141	our-105952	4,16,3	105.952	-12.189	No	comparisons/witness
 figure4-6-bridge	4,16,2	297.909	our-105952	4,16,3	105.952	-191.957	No	comparisons/witnesses/figure4-6-bridge-net.json	comparisons/witnesses/our-105952-net.json
 bdd-6-q2258	4,16,2	427.314	our-105952	4,16,3	105.952	-321.362	No	comparisons/witnesses/bdd-6-q2258-net.json	comparisons/witnesses/our-105952-net.json
 ras-6-d3	16,32,2	82.585	our-small-6	16,32,2	82.585	0.000	No	comparisons/witnesses/ras-6-d3-net.json	comparisons/witnesses/our-small-6-net.json
-bdd-7-x3	2,16,2	551.304	gold7	2,16,2	213.825	-337.479	No	comparisons/witnesses/bdd-7-x3-net.json	comparisons/witnesses/gold7-net.json
+bdd-7-x3	2,16,2	551.304	gold7	2,16,2	152.652	-398.652	No	comparisons/witnesses/bdd-7-x3-net.json	comparisons/witnesses/gold7-net.json
 ras-7-d4	8,32,2	118.141	our-109789	8,32,2	109.789	-8.352	No	comparisons/witnesses/ras-7-d4-net.json	comparisons/witnesses/our-109789-net.json
 ras-7-d3	32,64,2	82.585	our-small-7	32,64,2	82.585	0.000	No	comparisons/witnesses/ras-7-d3-net.json	comparisons/witnesses/our-small-7-net.json
 jia	4,32,7	580.675	our-180538	4,32,7	180.538	-400.137	No	comparisons/witnesses/jia-net.json	comparisons/witnesses/our-180538-net.json

@@ -16,7 +16,7 @@ from verify_artifact import read_tsv,area_ps
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--row',type=int,required=True,choices=range(1,14))
+    p.add_argument('--row',type=int,required=True,choices=range(1,15))
     p.add_argument('--output',type=Path,required=True,help='a new or empty output directory')
     p.add_argument('--dc',default='dc_shell',help='Design Compiler executable or site launcher')
     p.add_argument('--bash-launcher',action='store_true',help='run a shell-script DC launcher through bash')

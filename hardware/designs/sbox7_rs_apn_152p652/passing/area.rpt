@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : sbox7_rs_apn_152p652
+Version: L-2016.03-SP1
+Date   : Wed Dec  2 13:57:05 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /mnt/c/Users/chenhao/Desktop/lowAES/RSSB-ToSC-artifact/hardware/Nangate45/liberty/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                           14
+Number of nets:                           371
+Number of cells:                          364
+Number of combinational cells:            364
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        112
+Number of references:                       7
+
+Combinational area:                364.952001
+Buf/Inv area:                       98.685999
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   364.952001
+Total area:                 undefined
+1

@@ -8,7 +8,7 @@ row	n	triple	involutive	model_ps	star	source	netlist	truth
 7	7	2,16,2	No	551.304	False	Bilgin20	comparisons/witnesses/bdd-7-x3-net.json	tables/truth/table1-07.hex
 8	7	8,32,2	No	118.141	False	Ras22	comparisons/witnesses/ras-7-d4-net.json	tables/truth/table1-08.hex
 9	7	32,64,2	No	82.585	False	Ras22	comparisons/witnesses/ras-7-d3-net.json	tables/truth/table1-09.hex
-10	7	2,16,2	No	213.825	False	This Work	comparisons/witnesses/gold7-net.json	tables/truth/table1-10.hex
+10	7	2,16,2	No	152.652	False	This Work	comparisons/witnesses/gold7-net.json	tables/truth/table1-10.hex
 11	7	8,32,2	No	109.789	True	This Work	comparisons/witnesses/our-109789-net.json	tables/truth/table1-11.hex
 12	7	32,64,2	No	82.585	True	This Work	comparisons/witnesses/our-small-7-net.json	tables/truth/table1-12.hex
 13	8	4,32,7	No	580.675	False	JCF26	comparisons/witnesses/jia-net.json	tables/truth/table1-13.hex

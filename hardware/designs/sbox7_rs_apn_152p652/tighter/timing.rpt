@@ -1,0 +1,59 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : sbox7_rs_apn_152p652
+Version: L-2016.03-SP1
+Date   : Wed Dec  2 13:57:03 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: x[1] (input port clocked by vclk)
+  Endpoint: y[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  input external delay                                       0.0000     0.0000 f
+  x[1] (in)                                        0.0042    0.0036     0.0036 f
+  x[1] (net)                     1       2.9433              0.0000     0.0036 f
+  U4/ZN (INV_X2)                                   0.0100    0.0143     0.0179 r
+  n4 (net)                       2       6.5018              0.0000     0.0179 r
+  U5/ZN (INV_X2)                                   0.0054    0.0096     0.0275 f
+  n5 (net)                       1       5.7001              0.0000     0.0275 f
+  U26/ZN (INV_X4)                                  0.0169    0.0225     0.0500 r
+  n26 (net)                      1      25.2281              0.0000     0.0500 r
+  U27/ZN (INV_X16)                                 0.0077    0.0135     0.0635 f
+  n27 (net)                     39      59.3887              0.0000     0.0635 f
+  u0_13/ZN (OAI21_X1)                              0.0184    0.0310     0.0945 r
+  c0_w13 (net)                   1       1.7002              0.0000     0.0945 r
+  u0_14/ZN (INV_X1)                                0.0060    0.0087     0.1032 f
+  c0_w14 (net)                   1       1.5186              0.0000     0.1032 f
+  u0_36/ZN (OAI21_X1)                              0.0182    0.0184     0.1216 r
+  c0_w36 (net)                   1       1.6707              0.0000     0.1216 r
+  u0_43/ZN (OAI21_X1)                              0.0115    0.0231     0.1447 f
+  c0_w43 (net)                   1       2.6996              0.0000     0.1447 f
+  u0_46/ZN (OAI21_X2)                              0.0263    0.0365     0.1812 r
+  c0_w46 (net)                   1       6.8009              0.0000     0.1812 r
+  y[0] (out)                                       0.0263    0.0000     0.1812 r
+  data arrival time                                                     0.1812
+
+  max_delay                                                  0.1800     0.1800
+  output external delay                                      0.0000     0.1800
+  data required time                                                    0.1800
+  -------------------------------------------------------------------------------
+  data required time                                                    0.1800
+  data arrival time                                                    -0.1812
+  -------------------------------------------------------------------------------
+  slack (VIOLATED)                                                     -0.0012
+
+
+1

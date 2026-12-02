@@ -2,7 +2,7 @@
 
 | Path | Paper Correspondence |
 | --- | --- |
-| `runs.tsv` | Table 8: Metadata, target constraints, arrival times, and areas for all 25 synthesized modules |
+| `runs.tsv` | Table 8: Metadata, target constraints, arrival times, and areas for all 27 synthesized modules |
 | `designs/<name>/source.v` | Pre-synthesis structural Verilog input (circuit or LUT) |
 | `designs/<name>/sized.v` | Post-synthesis gate-sized Verilog netlist |
 | `designs/<name>/truth.hex` | Reference truth table for `<name>` |
